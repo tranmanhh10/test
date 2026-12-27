@@ -1,0 +1,4994 @@
+{
+  "commit": "ce7bcad224f24b2efcc41485e381e30e7cdc679f",
+  "records": [
+    {
+      "id": "copy-shared-copy",
+      "kind": "copy",
+      "slug": "shared-copy",
+      "values": {
+        "shared": {
+          "fields": {
+            "6e6f5a98a8c03f56": [
+              {
+                "file": "src/pages.js",
+                "line": 13,
+                "location": "Pricing notices"
+              }
+            ],
+            "11d7a470b6d845ea": [
+              {
+                "file": "src/pages.js",
+                "line": 22,
+                "location": "Price display"
+              }
+            ],
+            "acda67bdf1bb7eaa": [
+              {
+                "file": "src/pages.js",
+                "line": 23,
+                "location": "Price display"
+              }
+            ],
+            "444bf9f19be347c9": [
+              {
+                "file": "src/pages.js",
+                "line": 23,
+                "location": "Price display"
+              }
+            ],
+            "39d70c073b5d47d0": [
+              {
+                "file": "src/pages.js",
+                "line": 31,
+                "location": "Service cards"
+              }
+            ],
+            "2b347490bb98720b": [
+              {
+                "file": "src/pages.js",
+                "line": 34,
+                "location": "Service cards"
+              }
+            ],
+            "e494492e055e5b38": [
+              {
+                "file": "src/pages.js",
+                "line": 34,
+                "location": "Service cards"
+              }
+            ],
+            "dbcbbe24760f0887": [
+              {
+                "file": "src/pages.js",
+                "line": 44,
+                "location": "Training steps"
+              }
+            ],
+            "d927a8ee2aafcc9c": [
+              {
+                "file": "src/pages.js",
+                "line": 45,
+                "location": "Training steps"
+              }
+            ],
+            "535072b41b9373f3": [
+              {
+                "file": "src/pages.js",
+                "line": 46,
+                "location": "Training steps"
+              }
+            ],
+            "a5ea5345caf8885b": [
+              {
+                "file": "src/pages.js",
+                "line": 47,
+                "location": "Training steps"
+              }
+            ],
+            "cb26c421a9b58bf4": [
+              {
+                "file": "src/pages.js",
+                "line": 55,
+                "location": "Short FAQ"
+              }
+            ],
+            "fb857f7dc1a7f261": [
+              {
+                "file": "src/pages.js",
+                "line": 55,
+                "location": "Short FAQ"
+              }
+            ],
+            "f7910803d4413ecb": [
+              {
+                "file": "src/pages.js",
+                "line": 56,
+                "location": "Short FAQ"
+              }
+            ],
+            "f229aa424670d589": [
+              {
+                "file": "src/pages.js",
+                "line": 56,
+                "location": "Short FAQ"
+              }
+            ],
+            "fcbce2556d9b33b7": [
+              {
+                "file": "src/pages.js",
+                "line": 57,
+                "location": "Short FAQ"
+              }
+            ],
+            "f39caa74ee298de8": [
+              {
+                "file": "src/pages.js",
+                "line": 57,
+                "location": "Short FAQ"
+              }
+            ],
+            "eeec564898dbe3a6": [
+              {
+                "file": "src/pages.js",
+                "line": 60,
+                "location": "Short FAQ"
+              }
+            ],
+            "775203b6b1ecab44": [
+              {
+                "file": "src/pages.js",
+                "line": 60,
+                "location": "Short FAQ"
+              }
+            ],
+            "84c9f38867cc4848": [
+              {
+                "file": "src/pages.js",
+                "line": 61,
+                "location": "Short FAQ"
+              }
+            ],
+            "98aecb942d612fcf": [
+              {
+                "file": "src/pages.js",
+                "line": 61,
+                "location": "Short FAQ"
+              }
+            ],
+            "eb93b017147c4e8a": [
+              {
+                "file": "src/pages.js",
+                "line": 62,
+                "location": "Short FAQ"
+              }
+            ],
+            "bb506fc3fb1b0476": [
+              {
+                "file": "src/pages.js",
+                "line": 62,
+                "location": "Short FAQ"
+              }
+            ],
+            "74bafe9fee132889": [
+              {
+                "file": "src/pages.js",
+                "line": 67,
+                "location": "Short FAQ"
+              }
+            ],
+            "b5eeac377d44bdd4": [
+              {
+                "file": "src/pages.js",
+                "line": 67,
+                "location": "Short FAQ"
+              }
+            ],
+            "1e686c0f23f6b27e": [
+              {
+                "file": "src/pages.js",
+                "line": 68,
+                "location": "Short FAQ"
+              }
+            ],
+            "9024f7bee916e412": [
+              {
+                "file": "src/pages.js",
+                "line": 68,
+                "location": "Short FAQ"
+              }
+            ],
+            "0c0b94f86ef5271f": [
+              {
+                "file": "src/pages.js",
+                "line": 73,
+                "location": "Short FAQ"
+              }
+            ],
+            "607458f156d31d6e": [
+              {
+                "file": "src/presentation.js",
+                "line": 6,
+                "location": "hero"
+              },
+              {
+                "file": "src/presentation.js",
+                "line": 20,
+                "location": "annotatedPhoto"
+              }
+            ]
+          }
+        },
+        "en": {
+          "6e6f5a98a8c03f56": "Previously listed rates. Confirm current fees before arranging training.",
+          "11d7a470b6d845ea": "per session",
+          "acda67bdf1bb7eaa": "Ask about your request",
+          "444bf9f19be347c9": "June will discuss the scope and fees with you.",
+          "39d70c073b5d47d0": "Who it’s for:",
+          "2b347490bb98720b": "View service",
+          "e494492e055e5b38": "Learn more",
+          "dbcbbe24760f0887": "Share your dog’s needs, daily routines and goals.",
+          "d927a8ee2aafcc9c": "Understand your dog’s behaviour, learning history and environment.",
+          "535072b41b9373f3": "Practise with a tailored, positive training plan and guidance.",
+          "a5ea5345caf8885b": "Review progress and adapt the exercises as your dog learns.",
+          "cb26c421a9b58bf4": "Do you use positive reinforcement?",
+          "fb857f7dc1a7f261": "Yes. Training uses rewards to help dogs learn and practise useful skills.",
+          "f7910803d4413ecb": "How do I know which programme is right for my dog?",
+          "f229aa424670d589": "The services page sorts training by life stage and need. You can also tell June about your dog and ask which option fits.",
+          "fcbce2556d9b33b7": "Do you offer in-home training in Singapore?",
+          "f39caa74ee298de8": "June offers one-to-one training at home or in another familiar place in Singapore.",
+          "eeec564898dbe3a6": "How long is each training session?",
+          "775203b6b1ecab44": "The previous site listed individual sessions of around 60–75 minutes. Confirm timing when arranging training.",
+          "84c9f38867cc4848": "What is included in the price?",
+          "98aecb942d612fcf": "The listed puppy package covers 10 lessons over 10 weeks. Other programmes were priced per session. Ask June about the scope of your plan.",
+          "eb93b017147c4e8a": "How do I get started?",
+          "bb506fc3fb1b0476": "Contact June with your dog’s age, routines and what you hope to work on.",
+          "74bafe9fee132889": "What will my puppy practise over 10 weeks?",
+          "b5eeac377d44bdd4": "How is the plan personalised?",
+          "1e686c0f23f6b27e": "What should I share before we start?",
+          "9024f7bee916e412": "Share your dog’s routines, the situations you want help with and any goals you have.",
+          "0c0b94f86ef5271f": "Frequently Asked Questions",
+          "607458f156d31d6e": "Illustrative image"
+        },
+        "zh": {
+          "6e6f5a98a8c03f56": "以上为原网站所列费用，请在安排训练前确认现行收费。",
+          "11d7a470b6d845ea": "每节课",
+          "acda67bdf1bb7eaa": "咨询您的具体需求",
+          "444bf9f19be347c9": "June 会和您讨论训练内容及费用。",
+          "39d70c073b5d47d0": "适合对象：",
+          "2b347490bb98720b": "查看服务",
+          "e494492e055e5b38": "了解更多",
+          "dbcbbe24760f0887": "分享狗狗的需求、日常习惯和训练目标。",
+          "d927a8ee2aafcc9c": "了解狗狗的行为、学习经历与环境。",
+          "535072b41b9373f3": "在指导下，依据个性化的正向训练计划进行练习。",
+          "a5ea5345caf8885b": "回顾进展，并根据狗狗的学习情况调整练习。",
+          "cb26c421a9b58bf4": "您采用正向强化吗？",
+          "fb857f7dc1a7f261": "是的。训练通过奖励帮助狗狗学习并练习实用技能。",
+          "f7910803d4413ecb": "如何选择适合狗狗的课程？",
+          "f229aa424670d589": "训练服务页面按成长阶段和需求介绍课程。您也可以向 June 说明情况并询问适合的方案。",
+          "fcbce2556d9b33b7": "您在新加坡提供上门训练吗？",
+          "f39caa74ee298de8": "June 在新加坡提供一对一训练，可在家中或其他熟悉的环境进行。",
+          "eeec564898dbe3a6": "每节课多久？",
+          "775203b6b1ecab44": "原网站所列单节训练时长约为60至75分钟。请在安排训练时确认。",
+          "84c9f38867cc4848": "费用包含什么？",
+          "98aecb942d612fcf": "原网站所列幼犬套餐为10周10节课，其他课程按节收费。请向 June 确认您的计划包含哪些内容。",
+          "eb93b017147c4e8a": "如何开始？",
+          "bb506fc3fb1b0476": "请联系 June，说明狗狗的年龄、日常习惯和希望练习的内容。",
+          "74bafe9fee132889": "幼犬在10周内会练习什么？",
+          "b5eeac377d44bdd4": "如何制定个性化计划？",
+          "1e686c0f23f6b27e": "开始前应该提供哪些信息？",
+          "9024f7bee916e412": "请说明狗狗的日常习惯、您需要帮助的情境与期望目标。",
+          "0c0b94f86ef5271f": "常见问题",
+          "607458f156d31d6e": "示意图"
+        }
+      }
+    },
+    {
+      "id": "copy-home",
+      "kind": "copy",
+      "slug": "home",
+      "values": {
+        "shared": {
+          "fields": {
+            "32d2d69f17fb5053": [
+              {
+                "file": "src/pages.js",
+                "line": 81,
+                "location": "Home pricing"
+              }
+            ],
+            "1b4be6422a5c810a": [
+              {
+                "file": "src/pages.js",
+                "line": 82,
+                "location": "Home pricing"
+              }
+            ],
+            "32d74544e083ed34": [
+              {
+                "file": "src/pages.js",
+                "line": 82,
+                "location": "Home pricing"
+              }
+            ],
+            "a0120bb5354da6ac": [
+              {
+                "file": "src/pages.js",
+                "line": 82,
+                "location": "Home pricing"
+              }
+            ],
+            "b2f2d6f4c2a39df4": [
+              {
+                "file": "src/pages.js",
+                "line": 83,
+                "location": "Home pricing"
+              }
+            ],
+            "c9a327396944449c": [
+              {
+                "file": "src/pages.js",
+                "line": 84,
+                "location": "Home pricing"
+              }
+            ],
+            "8b8acbd3154468be": [
+              {
+                "file": "src/pages.js",
+                "line": 84,
+                "location": "Home pricing"
+              }
+            ],
+            "c3b2373d388f491e": [
+              {
+                "file": "src/pages.js",
+                "line": 84,
+                "location": "Home pricing"
+              }
+            ],
+            "447c55ccabfa4e61": [
+              {
+                "file": "src/pages.js",
+                "line": 91,
+                "location": "/"
+              }
+            ],
+            "04633d6dda7c07a5": [
+              {
+                "file": "src/pages.js",
+                "line": 93,
+                "location": "/"
+              }
+            ],
+            "7e2a5dd48bce012d": [
+              {
+                "file": "src/pages.js",
+                "line": 93,
+                "location": "/"
+              }
+            ],
+            "2336fa0ecf513e5f": [
+              {
+                "file": "src/pages.js",
+                "line": 94,
+                "location": "/"
+              }
+            ],
+            "b1f7e936259ba401": [
+              {
+                "file": "src/pages.js",
+                "line": 94,
+                "location": "/"
+              }
+            ],
+            "644481ccff34c44b": [
+              {
+                "file": "src/pages.js",
+                "line": 95,
+                "location": "/"
+              }
+            ],
+            "293534d69a904f7a": [
+              {
+                "file": "src/pages.js",
+                "line": 95,
+                "location": "/"
+              }
+            ],
+            "e2eab53fbc3b4aed": [
+              {
+                "file": "src/pages.js",
+                "line": 98,
+                "location": "/"
+              }
+            ],
+            "2a8f6dc96db1720d": [
+              {
+                "file": "src/pages.js",
+                "line": 98,
+                "location": "/"
+              }
+            ],
+            "1be4544f45c947cc": [
+              {
+                "file": "src/pages.js",
+                "line": 99,
+                "location": "/"
+              }
+            ],
+            "bacd9ce0c5893fdc": [
+              {
+                "file": "src/pages.js",
+                "line": 99,
+                "location": "/"
+              }
+            ],
+            "9024c87e75c4d43f": [
+              {
+                "file": "src/pages.js",
+                "line": 100,
+                "location": "/"
+              }
+            ],
+            "cab363518fb4dd7f": [
+              {
+                "file": "src/pages.js",
+                "line": 100,
+                "location": "/"
+              }
+            ],
+            "765d6ac91db133cd": [
+              {
+                "file": "src/pages.js",
+                "line": 101,
+                "location": "/"
+              }
+            ],
+            "e8728adfca9fafcb": [
+              {
+                "file": "src/pages.js",
+                "line": 101,
+                "location": "/"
+              }
+            ],
+            "5a1ccbc14b6d1c85": [
+              {
+                "file": "src/pages.js",
+                "line": 104,
+                "location": "/"
+              }
+            ],
+            "28e5d1b34be0def1": [
+              {
+                "file": "src/pages.js",
+                "line": 105,
+                "location": "/"
+              }
+            ],
+            "365482984b669c3f": [
+              {
+                "file": "src/pages.js",
+                "line": 105,
+                "location": "/"
+              }
+            ],
+            "bd361221db9e67a4": [
+              {
+                "file": "src/pages.js",
+                "line": 109,
+                "location": "/"
+              }
+            ],
+            "d702b419c8d2c789": [
+              {
+                "file": "src/pages.js",
+                "line": 109,
+                "location": "/"
+              }
+            ],
+            "49cdd96b8e971054": [
+              {
+                "file": "src/pages.js",
+                "line": 110,
+                "location": "/"
+              }
+            ],
+            "2ef89e0ac9ad89e4": [
+              {
+                "file": "src/pages.js",
+                "line": 110,
+                "location": "/"
+              }
+            ],
+            "0bf6989c5212c8e5": [
+              {
+                "file": "src/pages.js",
+                "line": 111,
+                "location": "/"
+              }
+            ],
+            "e2b3f8aa7b2fdffe": [
+              {
+                "file": "src/pages.js",
+                "line": 112,
+                "location": "/"
+              }
+            ],
+            "da1a4b43f0908912": [
+              {
+                "file": "src/pages.js",
+                "line": 112,
+                "location": "/"
+              }
+            ],
+            "ee71d1f4cdea19d7": [
+              {
+                "file": "src/pages.js",
+                "line": 113,
+                "location": "/"
+              }
+            ],
+            "544e1e9f92437e4e": [
+              {
+                "file": "src/pages.js",
+                "line": 114,
+                "location": "/"
+              }
+            ],
+            "07dfe5ec3a42800a": [
+              {
+                "file": "src/pages.js",
+                "line": 114,
+                "location": "/"
+              }
+            ],
+            "140990b962127ade": [
+              {
+                "file": "src/pages.js",
+                "line": 115,
+                "location": "/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "32d2d69f17fb5053": "Puppy Foundation",
+          "1b4be6422a5c810a": "Foundational life skills",
+          "32d74544e083ed34": "Socialisation and confidence",
+          "a0120bb5354da6ac": "Guided practice",
+          "b2f2d6f4c2a39df4": "Other Programmes",
+          "c9a327396944449c": "Everyday skills and behaviour support",
+          "8b8acbd3154468be": "Training in familiar settings",
+          "c3b2373d388f491e": "Individualised plans",
+          "447c55ccabfa4e61": "Positive reinforcement, science-led and tailored to your dog’s unique needs. Helping dogs and their people build a calmer, happier life together in Singapore.",
+          "04633d6dda7c07a5": "Positive Reinforcement",
+          "7e2a5dd48bce012d": "Reward-based, humane training.",
+          "2336fa0ecf513e5f": "Science-Based Approach",
+          "b1f7e936259ba401": "Informed by contemporary canine behaviour and learning science.",
+          "644481ccff34c44b": "Professional Background",
+          "293534d69a904f7a": "Explore the trainer’s education and accreditation.",
+          "e2eab53fbc3b4aed": "Humane Methods",
+          "2a8f6dc96db1720d": "Positive reinforcement helps build trust and skills.",
+          "1be4544f45c947cc": "Personalised Training Plans",
+          "bacd9ce0c5893fdc": "Adapted to your dog’s history and daily life.",
+          "9024c87e75c4d43f": "Builds Confidence",
+          "cab363518fb4dd7f": "Practise at a pace your dog is comfortable with.",
+          "765d6ac91db133cd": "A True Partnership",
+          "e8728adfca9fafcb": "Learn how to practise and reinforce skills together.",
+          "5a1ccbc14b6d1c85": "Dog training in Singapore",
+          "28e5d1b34be0def1": "Science-based dog training with kindness",
+          "365482984b669c3f": "at the core",
+          "bd361221db9e67a4": "Our Training Services",
+          "d702b419c8d2c789": "From puppies to rescue dogs, find science-based training for everyday life in Singapore.",
+          "49cdd96b8e971054": "How Training Works",
+          "2ef89e0ac9ad89e4": "A clear, supportive process for you and your dog.",
+          "0bf6989c5212c8e5": "Why Pet Owners Choose Us",
+          "e2b3f8aa7b2fdffe": "Training Programme Pricing",
+          "da1a4b43f0908912": "Compare the puppy package with the previously listed per-session rate.",
+          "ee71d1f4cdea19d7": "Quick answers about our training, approach and programmes.",
+          "544e1e9f92437e4e": "Ready to help your dog thrive?",
+          "07dfe5ec3a42800a": "Tell us about your dog, your goals and what you’d like help with.",
+          "140990b962127ade": "Dog Training in Singapore"
+        },
+        "zh": {
+          "32d2d69f17fb5053": "幼犬基础训练",
+          "1b4be6422a5c810a": "基础生活技能",
+          "32d74544e083ed34": "社会化与自信培养",
+          "a0120bb5354da6ac": "练习指导",
+          "b2f2d6f4c2a39df4": "其他课程",
+          "c9a327396944449c": "日常技能与行为支持",
+          "8b8acbd3154468be": "在熟悉的环境训练",
+          "c3b2373d388f491e": "个性化计划",
+          "447c55ccabfa4e61": "以科学和正向强化为基础，按狗狗的个别需要调整训练，帮助新加坡的狗狗与家人建立更轻松、快乐的共同生活。",
+          "04633d6dda7c07a5": "正向强化",
+          "7e2a5dd48bce012d": "以奖励为基础的温和训练。",
+          "2336fa0ecf513e5f": "以科学为基础",
+          "b1f7e936259ba401": "参考现代犬只行为与学习科学。",
+          "644481ccff34c44b": "专业背景",
+          "293534d69a904f7a": "查看训练师的教育与资质背景。",
+          "e2eab53fbc3b4aed": "温和的训练方式",
+          "2a8f6dc96db1720d": "以正向强化建立信任与技能。",
+          "1be4544f45c947cc": "个性化训练计划",
+          "bacd9ce0c5893fdc": "根据狗狗过往经历及日常生活调整。",
+          "9024c87e75c4d43f": "培养自信",
+          "cab363518fb4dd7f": "按狗狗能适应的节奏练习。",
+          "765d6ac91db133cd": "与家人共同练习",
+          "e8728adfca9fafcb": "学习如何一起练习、巩固所学技能。",
+          "5a1ccbc14b6d1c85": "新加坡犬只训练",
+          "28e5d1b34be0def1": "以科学和善意为基础的犬只",
+          "365482984b669c3f": "训练",
+          "bd361221db9e67a4": "我们的训练服务",
+          "d702b419c8d2c789": "从幼犬到救助犬，为新加坡狗狗的日常生活提供科学训练。",
+          "49cdd96b8e971054": "训练如何进行",
+          "2ef89e0ac9ad89e4": "为您和狗狗提供清楚、有指导的训练流程。",
+          "0bf6989c5212c8e5": "宠物主人选择我们的原因",
+          "e2b3f8aa7b2fdffe": "训练课程费用",
+          "da1a4b43f0908912": "比较幼犬基础课程套餐与原网站所列单节训练费用。",
+          "ee71d1f4cdea19d7": "快速了解我们的训练方法和课程。",
+          "544e1e9f92437e4e": "准备好帮助狗狗建立新技能了吗？",
+          "07dfe5ec3a42800a": "请告诉我们狗狗的情况、您的目标与需要的帮助。",
+          "140990b962127ade": "新加坡犬只训练"
+        }
+      }
+    },
+    {
+      "id": "copy-services",
+      "kind": "copy",
+      "slug": "services",
+      "values": {
+        "shared": {
+          "fields": {
+            "247c6b9c227c76b9": [
+              {
+                "file": "src/pages.js",
+                "line": 122,
+                "location": "/services/"
+              }
+            ],
+            "0be41e7e03eea8c0": [
+              {
+                "file": "src/pages.js",
+                "line": 124,
+                "location": "/services/"
+              }
+            ],
+            "c880da8d826c0095": [
+              {
+                "file": "src/pages.js",
+                "line": 126,
+                "location": "/services/"
+              }
+            ],
+            "e4c125a6d6971dd9": [
+              {
+                "file": "src/pages.js",
+                "line": 126,
+                "location": "/services/"
+              }
+            ],
+            "7c69d9e809b54d88": [
+              {
+                "file": "src/pages.js",
+                "line": 126,
+                "location": "/services/"
+              }
+            ],
+            "80ae33e0140756d7": [
+              {
+                "file": "src/pages.js",
+                "line": 127,
+                "location": "/services/"
+              }
+            ],
+            "20445bc28f1f5c2b": [
+              {
+                "file": "src/pages.js",
+                "line": 127,
+                "location": "/services/"
+              }
+            ],
+            "2a47f83473df8975": [
+              {
+                "file": "src/pages.js",
+                "line": 127,
+                "location": "/services/"
+              }
+            ],
+            "c894d5c987f9746d": [
+              {
+                "file": "src/pages.js",
+                "line": 130,
+                "location": "/services/"
+              }
+            ],
+            "b1c288356eacfd8f": [
+              {
+                "file": "src/pages.js",
+                "line": 130,
+                "location": "/services/"
+              }
+            ],
+            "c08f4a2d14c26e26": [
+              {
+                "file": "src/pages.js",
+                "line": 131,
+                "location": "/services/"
+              }
+            ],
+            "c4f4904415f5b7f7": [
+              {
+                "file": "src/pages.js",
+                "line": 132,
+                "location": "/services/"
+              }
+            ],
+            "4901144187fc17d8": [
+              {
+                "file": "src/pages.js",
+                "line": 134,
+                "location": "/services/"
+              }
+            ],
+            "2b48bfb6815be389": [
+              {
+                "file": "src/pages.js",
+                "line": 134,
+                "location": "/services/"
+              }
+            ],
+            "336ee946f14af4bd": [
+              {
+                "file": "src/pages.js",
+                "line": 135,
+                "location": "/services/"
+              }
+            ],
+            "27ecd00cf78359b1": [
+              {
+                "file": "src/pages.js",
+                "line": 135,
+                "location": "/services/"
+              }
+            ],
+            "e853447bf07b5311": [
+              {
+                "file": "src/pages.js",
+                "line": 137,
+                "location": "/services/"
+              }
+            ],
+            "558100dcbc185ab3": [
+              {
+                "file": "src/pages.js",
+                "line": 137,
+                "location": "/services/"
+              }
+            ],
+            "03e397ab92db76ce": [
+              {
+                "file": "src/pages.js",
+                "line": 138,
+                "location": "/services/"
+              }
+            ],
+            "5b4d917fd8555979": [
+              {
+                "file": "src/pages.js",
+                "line": 138,
+                "location": "/services/"
+              }
+            ],
+            "7209dfa0dad6b791": [
+              {
+                "file": "src/pages.js",
+                "line": 139,
+                "location": "/services/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "247c6b9c227c76b9": "Services",
+          "0be41e7e03eea8c0": "Science-based, compassionate training tailored to your dog’s age, background and needs, from early learning to behaviour support.",
+          "c880da8d826c0095": "Puppy",
+          "e4c125a6d6971dd9": "Adolescent / Adult",
+          "7c69d9e809b54d88": "Behaviour Concerns",
+          "80ae33e0140756d7": "Rescue Dog",
+          "20445bc28f1f5c2b": "Environmental Transition",
+          "2a47f83473df8975": "Custom Needs",
+          "c894d5c987f9746d": "Training support for every stage of your dog’s",
+          "b1c288356eacfd8f": "journey",
+          "c08f4a2d14c26e26": "Our Services",
+          "c4f4904415f5b7f7": "Explore all services",
+          "4901144187fc17d8": "Our 6 Core Services",
+          "2b48bfb6815be389": "Training for dogs at different life stages and with different needs.",
+          "336ee946f14af4bd": "Which Service Is Right for You?",
+          "27ecd00cf78359b1": "Use this guide to find the service that best matches your dog’s stage and needs.",
+          "e853447bf07b5311": "How to Get Started",
+          "558100dcbc185ab3": "Start by sharing your goals, then discuss a personalised training plan.",
+          "03e397ab92db76ce": "Ready to take the next step?",
+          "5b4d917fd8555979": "Talk to June about your dog, your goals and what support would suit you.",
+          "7209dfa0dad6b791": "Dog Training Services in Singapore"
+        },
+        "zh": {
+          "247c6b9c227c76b9": "训练服务",
+          "0be41e7e03eea8c0": "根据狗狗的年龄、经历和需要，提供以科学与善意为本的训练，涵盖早期学习和行为支持。",
+          "c880da8d826c0095": "幼犬",
+          "e4c125a6d6971dd9": "青少年犬／成年犬",
+          "7c69d9e809b54d88": "行为困扰",
+          "80ae33e0140756d7": "救助犬",
+          "20445bc28f1f5c2b": "环境变化",
+          "2a47f83473df8975": "个别需求",
+          "c894d5c987f9746d": "陪伴狗狗每一个成长阶段的",
+          "b1c288356eacfd8f": "训练支持",
+          "c08f4a2d14c26e26": "我们的服务",
+          "c4f4904415f5b7f7": "查看所有服务",
+          "4901144187fc17d8": "六项主要训练服务",
+          "2b48bfb6815be389": "适合不同成长阶段和需要的训练。",
+          "336ee946f14af4bd": "哪项服务适合您？",
+          "27ecd00cf78359b1": "根据狗狗的成长阶段与需要选择训练服务。",
+          "e853447bf07b5311": "如何开始",
+          "558100dcbc185ab3": "先分享您的目标，再讨论适合狗狗的个性化训练计划。",
+          "03e397ab92db76ce": "准备好踏出下一步了吗？",
+          "5b4d917fd8555979": "和 June 聊聊狗狗的情况、您的目标以及合适的训练支持。",
+          "7209dfa0dad6b791": "新加坡犬只训练服务"
+        }
+      }
+    },
+    {
+      "id": "copy-service-template",
+      "kind": "copy",
+      "slug": "service-template",
+      "values": {
+        "shared": {
+          "fields": {
+            "9efd835d4286caad": [
+              {
+                "file": "src/pages.js",
+                "line": 150,
+                "location": "/services/:slug/"
+              }
+            ],
+            "c4c50a63b7f0e008": [
+              {
+                "file": "src/pages.js",
+                "line": 155,
+                "location": "/services/:slug/"
+              }
+            ],
+            "df8e02c3885bcdaf": [
+              {
+                "file": "src/pages.js",
+                "line": 155,
+                "location": "/services/:slug/"
+              }
+            ],
+            "351eb95cd0ecb76c": [
+              {
+                "file": "src/pages.js",
+                "line": 156,
+                "location": "/services/:slug/"
+              }
+            ],
+            "e4bb68dccaf41069": [
+              {
+                "file": "src/pages.js",
+                "line": 156,
+                "location": "/services/:slug/"
+              }
+            ],
+            "bb5cf3e362e5fc97": [
+              {
+                "file": "src/pages.js",
+                "line": 157,
+                "location": "/services/:slug/"
+              }
+            ],
+            "0a2a74833320a1ce": [
+              {
+                "file": "src/pages.js",
+                "line": 157,
+                "location": "/services/:slug/"
+              }
+            ],
+            "71f9815fbefd5579": [
+              {
+                "file": "src/pages.js",
+                "line": 158,
+                "location": "/services/:slug/"
+              }
+            ],
+            "3c8148a790e61601": [
+              {
+                "file": "src/pages.js",
+                "line": 158,
+                "location": "/services/:slug/"
+              }
+            ],
+            "aeae610d0d2c19fc": [
+              {
+                "file": "src/pages.js",
+                "line": 159,
+                "location": "/services/:slug/"
+              }
+            ],
+            "629ac047576fe2bc": [
+              {
+                "file": "src/pages.js",
+                "line": 159,
+                "location": "/services/:slug/"
+              }
+            ],
+            "f25b78b5c0eb763a": [
+              {
+                "file": "src/pages.js",
+                "line": 160,
+                "location": "/services/:slug/"
+              }
+            ],
+            "423e652673885985": [
+              {
+                "file": "src/pages.js",
+                "line": 160,
+                "location": "/services/:slug/"
+              }
+            ],
+            "25343cbe0e555a23": [
+              {
+                "file": "src/pages.js",
+                "line": 163,
+                "location": "/services/:slug/"
+              }
+            ],
+            "95603832d309c40d": [
+              {
+                "file": "src/pages.js",
+                "line": 163,
+                "location": "/services/:slug/"
+              }
+            ],
+            "b5de5338c3bb9a4f": [
+              {
+                "file": "src/pages.js",
+                "line": 164,
+                "location": "/services/:slug/"
+              }
+            ],
+            "4c963d50ef2e5627": [
+              {
+                "file": "src/pages.js",
+                "line": 164,
+                "location": "/services/:slug/"
+              }
+            ],
+            "09067acc72675489": [
+              {
+                "file": "src/pages.js",
+                "line": 165,
+                "location": "/services/:slug/"
+              }
+            ],
+            "1202518d6aa26aab": [
+              {
+                "file": "src/pages.js",
+                "line": 165,
+                "location": "/services/:slug/"
+              }
+            ],
+            "7a380608ebd10a88": [
+              {
+                "file": "src/pages.js",
+                "line": 166,
+                "location": "/services/:slug/"
+              }
+            ],
+            "0552ac84c48433f4": [
+              {
+                "file": "src/pages.js",
+                "line": 166,
+                "location": "/services/:slug/"
+              }
+            ],
+            "951e27aa229e0678": [
+              {
+                "file": "src/pages.js",
+                "line": 167,
+                "location": "/services/:slug/"
+              }
+            ],
+            "c62485a12669f36f": [
+              {
+                "file": "src/pages.js",
+                "line": 167,
+                "location": "/services/:slug/"
+              }
+            ],
+            "6d1542c488c4d355": [
+              {
+                "file": "src/pages.js",
+                "line": 167,
+                "location": "/services/:slug/"
+              }
+            ],
+            "d0c73b2cfee43f5e": [
+              {
+                "file": "src/pages.js",
+                "line": 167,
+                "location": "/services/:slug/"
+              }
+            ],
+            "04633d6dda7c07a5": [
+              {
+                "file": "src/pages.js",
+                "line": 169,
+                "location": "/services/:slug/"
+              }
+            ],
+            "f58870ba4a724073": [
+              {
+                "file": "src/pages.js",
+                "line": 169,
+                "location": "/services/:slug/"
+              }
+            ],
+            "0e61021b0806a074": [
+              {
+                "file": "src/pages.js",
+                "line": 170,
+                "location": "/services/:slug/"
+              }
+            ],
+            "a65f619aa4095313": [
+              {
+                "file": "src/pages.js",
+                "line": 170,
+                "location": "/services/:slug/"
+              }
+            ],
+            "bdcc9b8374fa129b": [
+              {
+                "file": "src/pages.js",
+                "line": 171,
+                "location": "/services/:slug/"
+              }
+            ],
+            "4208e8f6cd372e18": [
+              {
+                "file": "src/pages.js",
+                "line": 171,
+                "location": "/services/:slug/"
+              }
+            ],
+            "5a1ccbc14b6d1c85": [
+              {
+                "file": "src/pages.js",
+                "line": 183,
+                "location": "/services/:slug/"
+              }
+            ],
+            "235e15bf93b9f59a": [
+              {
+                "file": "src/pages.js",
+                "line": 186,
+                "location": "/services/:slug/"
+              }
+            ],
+            "eb7130f91f25ba74": [
+              {
+                "file": "src/pages.js",
+                "line": 187,
+                "location": "/services/:slug/"
+              }
+            ],
+            "a87c487e68badee4": [
+              {
+                "file": "src/pages.js",
+                "line": 188,
+                "location": "/services/:slug/"
+              }
+            ],
+            "8ad6161ba74651d3": [
+              {
+                "file": "src/pages.js",
+                "line": 189,
+                "location": "/services/:slug/"
+              }
+            ],
+            "10f0c1b2b6101c61": [
+              {
+                "file": "src/pages.js",
+                "line": 189,
+                "location": "/services/:slug/"
+              }
+            ],
+            "f5ef5de2669e9315": [
+              {
+                "file": "src/pages.js",
+                "line": 191,
+                "location": "/services/:slug/"
+              }
+            ],
+            "4278febfc8e2fe97": [
+              {
+                "file": "src/pages.js",
+                "line": 191,
+                "location": "/services/:slug/"
+              }
+            ],
+            "72b66fd226516211": [
+              {
+                "file": "src/pages.js",
+                "line": 192,
+                "location": "/services/:slug/"
+              }
+            ],
+            "d722ccb6105bcab4": [
+              {
+                "file": "src/pages.js",
+                "line": 193,
+                "location": "/services/:slug/"
+              }
+            ],
+            "da9a03e9e8bc3421": [
+              {
+                "file": "src/pages.js",
+                "line": 194,
+                "location": "/services/:slug/"
+              }
+            ],
+            "ee8597102af665cc": [
+              {
+                "file": "src/pages.js",
+                "line": 194,
+                "location": "/services/:slug/"
+              }
+            ],
+            "1084da75f8fdbb8d": [
+              {
+                "file": "src/pages.js",
+                "line": 195,
+                "location": "/services/:slug/"
+              }
+            ],
+            "f74e76c5f70a54dd": [
+              {
+                "file": "src/pages.js",
+                "line": 195,
+                "location": "/services/:slug/"
+              }
+            ],
+            "7c8ac9bd51ff8f1c": [
+              {
+                "file": "src/pages.js",
+                "line": 195,
+                "location": "/services/:slug/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "9efd835d4286caad": "A positive start for puppies aged 2–5 months.",
+          "c4c50a63b7f0e008": "Confidence",
+          "df8e02c3885bcdaf": "Introduce new places and situations at a pace your puppy can manage.",
+          "351eb95cd0ecb76c": "Socialisation",
+          "e4bb68dccaf41069": "Practise positive experiences around people, dogs and familiar environments.",
+          "bb5cf3e362e5fc97": "Life Skills",
+          "0a2a74833320a1ce": "Lay the groundwork for everyday habits at home.",
+          "71f9815fbefd5579": "Handling & Grooming",
+          "3c8148a790e61601": "Practise gentle handling for everyday care.",
+          "aeae610d0d2c19fc": "Toileting",
+          "629ac047576fe2bc": "Build a consistent toilet routine.",
+          "f25b78b5c0eb763a": "Biting & Chewing Habits",
+          "423e652673885985": "Help your puppy practise appropriate chewing habits.",
+          "25343cbe0e555a23": "New puppy owners",
+          "95603832d309c40d": "For families who want to build good habits early.",
+          "b5de5338c3bb9a4f": "Puppies aged 2–5 months",
+          "4c963d50ef2e5627": "Age range listed for Puppy Foundation.",
+          "09067acc72675489": "Everyday life at home",
+          "1202518d6aa26aab": "Practise routines and basic skills together.",
+          "7a380608ebd10a88": "Growing confidence",
+          "0552ac84c48433f4": "Support socialisation at a pace your dog can manage.",
+          "951e27aa229e0678": "Training goals",
+          "c62485a12669f36f": ", ",
+          "6d1542c488c4d355": "Owner participation",
+          "d0c73b2cfee43f5e": "Learn exercises you can practise together.",
+          "04633d6dda7c07a5": "Positive Reinforcement",
+          "f58870ba4a724073": "Build skills through rewards and guided practice.",
+          "0e61021b0806a074": "Personalised Support",
+          "a65f619aa4095313": "Adapt exercises to your dog’s needs and pace.",
+          "bdcc9b8374fa129b": "Owner Coaching",
+          "4208e8f6cd372e18": "Learn what to practise at home and in familiar settings.",
+          "5a1ccbc14b6d1c85": "Dog training in Singapore",
+          "235e15bf93b9f59a": "Who this is for",
+          "eb7130f91f25ba74": "What we focus on",
+          "a87c487e68badee4": "Our approach",
+          "8ad6161ba74651d3": "How the programme works",
+          "10f0c1b2b6101c61": "A structured process with skills you can practise between sessions.",
+          "f5ef5de2669e9315": "Puppy Foundation Programme",
+          "4278febfc8e2fe97": "Training fees",
+          "72b66fd226516211": "Training focus",
+          "d722ccb6105bcab4": "Quick answers about the training programme.",
+          "da9a03e9e8bc3421": "Related Services",
+          "ee8597102af665cc": "Explore training for different stages and needs.",
+          "1084da75f8fdbb8d": "Ready to give your puppy a positive start?",
+          "f74e76c5f70a54dd": "Ready to talk about training?",
+          "7c8ac9bd51ff8f1c": "Tell us about your dog and what you’d like to work on together."
+        },
+        "zh": {
+          "9efd835d4286caad": "为2至5个月大的幼犬建立积极的起点。",
+          "c4c50a63b7f0e008": "建立自信",
+          "df8e02c3885bcdaf": "按幼犬能适应的节奏接触新地点与情境。",
+          "351eb95cd0ecb76c": "社会化",
+          "e4bb68dccaf41069": "练习与人、犬只及日常环境的积极接触。",
+          "bb5cf3e362e5fc97": "生活技能",
+          "0a2a74833320a1ce": "为居家日常习惯打下基础。",
+          "71f9815fbefd5579": "身体接触与梳理",
+          "3c8148a790e61601": "练习日常护理所需的温和身体接触。",
+          "aeae610d0d2c19fc": "如厕",
+          "629ac047576fe2bc": "建立一致的如厕习惯。",
+          "f25b78b5c0eb763a": "啃咬习惯",
+          "423e652673885985": "帮助幼犬练习合适的啃咬习惯。",
+          "25343cbe0e555a23": "新手幼犬主人",
+          "95603832d309c40d": "适合希望尽早建立良好习惯的家庭。",
+          "b5de5338c3bb9a4f": "2至5个月大的幼犬",
+          "4c963d50ef2e5627": "幼犬基础训练所列年龄范围。",
+          "09067acc72675489": "日常家庭生活",
+          "1202518d6aa26aab": "一起练习日常习惯和基础技能。",
+          "7a380608ebd10a88": "培养自信",
+          "0552ac84c48433f4": "按幼犬能承受的节奏进行社会化练习。",
+          "951e27aa229e0678": "训练目标",
+          "c62485a12669f36f": "、",
+          "6d1542c488c4d355": "主人参与",
+          "d0c73b2cfee43f5e": "学习您可以和狗狗一起做的练习。",
+          "04633d6dda7c07a5": "正向强化",
+          "f58870ba4a724073": "通过奖励和指导练习建立技能。",
+          "0e61021b0806a074": "个性化支持",
+          "a65f619aa4095313": "按狗狗的需要和学习节奏调整练习。",
+          "bdcc9b8374fa129b": "主人指导",
+          "4208e8f6cd372e18": "了解如何在家中和熟悉的环境练习。",
+          "5a1ccbc14b6d1c85": "新加坡犬只训练",
+          "235e15bf93b9f59a": "适合对象",
+          "eb7130f91f25ba74": "训练重点",
+          "a87c487e68badee4": "我们的训练方法",
+          "8ad6161ba74651d3": "课程如何进行",
+          "10f0c1b2b6101c61": "循序渐进地训练，并在课间练习所学技能。",
+          "f5ef5de2669e9315": "幼犬基础训练课程",
+          "4278febfc8e2fe97": "训练费用",
+          "72b66fd226516211": "训练重点",
+          "d722ccb6105bcab4": "快速了解这项训练课程。",
+          "da9a03e9e8bc3421": "相关服务",
+          "ee8597102af665cc": "查看适合不同阶段与需要的训练。",
+          "1084da75f8fdbb8d": "准备好帮助幼犬建立积极的起点了吗？",
+          "f74e76c5f70a54dd": "准备好聊聊训练了吗？",
+          "7c8ac9bd51ff8f1c": "告诉我们狗狗的情况以及您想一起练习的内容。"
+        }
+      }
+    },
+    {
+      "id": "copy-about",
+      "kind": "copy",
+      "slug": "about",
+      "values": {
+        "shared": {
+          "fields": {
+            "a0007caff6ca146f": [
+              {
+                "file": "src/pages.js",
+                "line": 204,
+                "location": "/about/"
+              }
+            ],
+            "a652c44a4b761c2c": [
+              {
+                "file": "src/pages.js",
+                "line": 206,
+                "location": "/about/"
+              }
+            ],
+            "04633d6dda7c07a5": [
+              {
+                "file": "src/pages.js",
+                "line": 208,
+                "location": "/about/"
+              }
+            ],
+            "f078bce17f829980": [
+              {
+                "file": "src/pages.js",
+                "line": 208,
+                "location": "/about/"
+              }
+            ],
+            "0f5c5c397d32fce0": [
+              {
+                "file": "src/pages.js",
+                "line": 209,
+                "location": "/about/"
+              }
+            ],
+            "75d6379a56a63209": [
+              {
+                "file": "src/pages.js",
+                "line": 209,
+                "location": "/about/"
+              }
+            ],
+            "e2eab53fbc3b4aed": [
+              {
+                "file": "src/pages.js",
+                "line": 210,
+                "location": "/about/"
+              }
+            ],
+            "7ca507d6a5f0f293": [
+              {
+                "file": "src/pages.js",
+                "line": 210,
+                "location": "/about/"
+              }
+            ],
+            "d7b3f5ae1b956cbd": [
+              {
+                "file": "src/pages.js",
+                "line": 211,
+                "location": "/about/"
+              }
+            ],
+            "c4131928f53cdf53": [
+              {
+                "file": "src/pages.js",
+                "line": 211,
+                "location": "/about/"
+              }
+            ],
+            "78d01e31cf4de253": [
+              {
+                "file": "src/pages.js",
+                "line": 214,
+                "location": "/about/"
+              }
+            ],
+            "2256114038b0224b": [
+              {
+                "file": "src/pages.js",
+                "line": 214,
+                "location": "/about/"
+              }
+            ],
+            "2dc3d397aed42f09": [
+              {
+                "file": "src/pages.js",
+                "line": 215,
+                "location": "/about/"
+              }
+            ],
+            "28eac7bb2d86d9bb": [
+              {
+                "file": "src/pages.js",
+                "line": 215,
+                "location": "/about/"
+              }
+            ],
+            "1acbb6f0f5fdab1e": [
+              {
+                "file": "src/pages.js",
+                "line": 216,
+                "location": "/about/"
+              }
+            ],
+            "50892c7ac37c3ef9": [
+              {
+                "file": "src/pages.js",
+                "line": 216,
+                "location": "/about/"
+              }
+            ],
+            "6f5383fc2d9e6055": [
+              {
+                "file": "src/pages.js",
+                "line": 217,
+                "location": "/about/"
+              }
+            ],
+            "17ebac9b42f7bcc8": [
+              {
+                "file": "src/pages.js",
+                "line": 217,
+                "location": "/about/"
+              }
+            ],
+            "749ef8a80b5e2077": [
+              {
+                "file": "src/pages.js",
+                "line": 220,
+                "location": "/about/"
+              }
+            ],
+            "f5c05996aab26a8b": [
+              {
+                "file": "src/pages.js",
+                "line": 220,
+                "location": "/about/"
+              },
+              {
+                "file": "src/pages.js",
+                "line": 221,
+                "location": "/about/"
+              }
+            ],
+            "246087dff7a800db": [
+              {
+                "file": "src/pages.js",
+                "line": 221,
+                "location": "/about/"
+              }
+            ],
+            "a9a4414e4ff8f070": [
+              {
+                "file": "src/pages.js",
+                "line": 222,
+                "location": "/about/"
+              }
+            ],
+            "106e32f3ef9bb38d": [
+              {
+                "file": "src/pages.js",
+                "line": 222,
+                "location": "/about/"
+              }
+            ],
+            "9b02af94cb884bf9": [
+              {
+                "file": "src/pages.js",
+                "line": 224,
+                "location": "/about/"
+              }
+            ],
+            "000ad2b8b36ec44d": [
+              {
+                "file": "src/pages.js",
+                "line": 224,
+                "location": "/about/"
+              }
+            ],
+            "dff53de07f3c84b6": [
+              {
+                "file": "src/pages.js",
+                "line": 228,
+                "location": "/about/"
+              }
+            ],
+            "3104c56a8f652f42": [
+              {
+                "file": "src/pages.js",
+                "line": 230,
+                "location": "/about/"
+              }
+            ],
+            "00fcdd28ea4aa293": [
+              {
+                "file": "src/pages.js",
+                "line": 231,
+                "location": "/about/"
+              }
+            ],
+            "813a9fb9d931c96c": [
+              {
+                "file": "src/pages.js",
+                "line": 232,
+                "location": "/about/"
+              }
+            ],
+            "9f41783162e7ad0c": [
+              {
+                "file": "src/pages.js",
+                "line": 234,
+                "location": "/about/"
+              }
+            ],
+            "ce0d6ca16d3453e9": [
+              {
+                "file": "src/pages.js",
+                "line": 234,
+                "location": "/about/"
+              }
+            ],
+            "dbebd29d57ab82cb": [
+              {
+                "file": "src/pages.js",
+                "line": 236,
+                "location": "/about/"
+              }
+            ],
+            "d0dd6b4fb4cc6c56": [
+              {
+                "file": "src/pages.js",
+                "line": 236,
+                "location": "/about/"
+              }
+            ],
+            "36810e5decb2fe5a": [
+              {
+                "file": "src/pages.js",
+                "line": 237,
+                "location": "/about/"
+              }
+            ],
+            "1672b4f9127dfa9f": [
+              {
+                "file": "src/pages.js",
+                "line": 237,
+                "location": "/about/"
+              }
+            ],
+            "0af20f926cab7df5": [
+              {
+                "file": "src/pages.js",
+                "line": 238,
+                "location": "/about/"
+              }
+            ],
+            "d16e0501c01b540b": [
+              {
+                "file": "src/pages.js",
+                "line": 238,
+                "location": "/about/"
+              }
+            ],
+            "e2264583f73429ab": [
+              {
+                "file": "src/pages.js",
+                "line": 239,
+                "location": "/about/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "a0007caff6ca146f": "About",
+          "a652c44a4b761c2c": "Science-based, compassionate dog training in Singapore, helping dogs and their people build skills and confidence together.",
+          "04633d6dda7c07a5": "Positive Reinforcement",
+          "f078bce17f829980": "Reward desired behaviours to build learning and trust.",
+          "0f5c5c397d32fce0": "Individualised Plans",
+          "75d6379a56a63209": "Tailor training to your dog’s temperament, history and daily life.",
+          "e2eab53fbc3b4aed": "Humane Methods",
+          "7ca507d6a5f0f293": "Use learning principles with attention to your dog’s welfare.",
+          "d7b3f5ae1b956cbd": "Owner Partnership",
+          "c4131928f53cdf53": "Build the knowledge and skills to practise with your dog at home.",
+          "78d01e31cf4de253": "Kindness & Respect",
+          "2256114038b0224b": "Work with each dog’s individual needs and pace.",
+          "2dc3d397aed42f09": "Confidence-Building",
+          "28eac7bb2d86d9bb": "Build practical skills through achievable steps.",
+          "1acbb6f0f5fdab1e": "Science-Led Methods",
+          "50892c7ac37c3ef9": "Draw on behaviour and learning science.",
+          "6f5383fc2d9e6055": "Practical Support",
+          "17ebac9b42f7bcc8": "Practise skills that fit your everyday life.",
+          "749ef8a80b5e2077": "AVS",
+          "f5c05996aab26a8b": "Accredited Dog Trainer",
+          "246087dff7a800db": "IAABC",
+          "a9a4414e4ff8f070": "Utah State University",
+          "106e32f3ef9bb38d": "Learning and Living with Animals",
+          "9b02af94cb884bf9": "Professional Accreditation",
+          "000ad2b8b36ec44d": "Training and education details listed on the former website. Current status is pending confirmation.",
+          "dff53de07f3c84b6": "Our services",
+          "3104c56a8f652f42": "Meet June Lim",
+          "00fcdd28ea4aa293": "June Lim leads one-to-one training at A Smiling Leash in Singapore. Her work with dogs includes rescue, fostering and rehabilitation.",
+          "813a9fb9d931c96c": "June uses positive reinforcement and has a particular interest in puppies and dogs who are anxious, fearful, reactive or have special needs. She adapts training to each dog and household.",
+          "9f41783162e7ad0c": "Our Training Philosophy",
+          "ce0d6ca16d3453e9": "A science-based, dog-centred approach that is kind and practical.",
+          "dbebd29d57ab82cb": "Our Values",
+          "d0dd6b4fb4cc6c56": "We support dogs and people with empathy, knowledge and practical skills.",
+          "36810e5decb2fe5a": "Training built on understanding and kindness",
+          "1672b4f9127dfa9f": "Practise skills you and your dog can use in everyday life.",
+          "0af20f926cab7df5": "Ready to start your dog’s journey with us?",
+          "d16e0501c01b540b": "Share your dog’s needs, goals and challenges with June.",
+          "e2264583f73429ab": "About June Lim and Our Training Approach"
+        },
+        "zh": {
+          "a0007caff6ca146f": "关于我们",
+          "a652c44a4b761c2c": "在新加坡提供以科学和善意为本的犬只训练，帮助狗狗与家人一起培养技能和自信。",
+          "04633d6dda7c07a5": "正向强化",
+          "f078bce17f829980": "奖励期望行为，促进学习并建立信任。",
+          "0f5c5c397d32fce0": "个性化计划",
+          "75d6379a56a63209": "根据狗狗的性格、经历与日常生活调整训练。",
+          "e2eab53fbc3b4aed": "温和的训练方式",
+          "7ca507d6a5f0f293": "应用学习原理，同时关注狗狗的福祉。",
+          "d7b3f5ae1b956cbd": "与主人合作",
+          "c4131928f53cdf53": "建立与狗狗在家练习所需的知识与技能。",
+          "78d01e31cf4de253": "善意与尊重",
+          "2256114038b0224b": "尊重每只狗狗的需要和节奏。",
+          "2dc3d397aed42f09": "建立自信",
+          "28eac7bb2d86d9bb": "通过可实现的小步骤建立实用技能。",
+          "1acbb6f0f5fdab1e": "以科学为基础",
+          "50892c7ac37c3ef9": "借鉴犬只行为与学习科学。",
+          "6f5383fc2d9e6055": "实用训练支持",
+          "17ebac9b42f7bcc8": "练习适合日常生活的技能。",
+          "749ef8a80b5e2077": "AVS",
+          "f5c05996aab26a8b": "认可犬只训练师",
+          "246087dff7a800db": "IAABC",
+          "a9a4414e4ff8f070": "犹他州立大学",
+          "106e32f3ef9bb38d": "与动物共同学习与生活",
+          "9b02af94cb884bf9": "专业资质",
+          "000ad2b8b36ec44d": "以下为原网站所列训练与教育资料，目前状态有待确认。",
+          "dff53de07f3c84b6": "我们的服务",
+          "3104c56a8f652f42": "认识 June Lim",
+          "00fcdd28ea4aa293": "June Lim 在新加坡的 A Smiling Leash 提供一对一训练。她有救助、寄养和康复犬只的经验。",
+          "813a9fb9d931c96c": "June 采用正向强化，尤其关注幼犬以及有焦虑、恐惧、反应性行为或特殊需要的犬只。她根据狗狗及家庭的情况调整训练。",
+          "9f41783162e7ad0c": "我们的训练理念",
+          "ce0d6ca16d3453e9": "以科学为基础、以犬只为中心，兼顾善意与实用的训练方法。",
+          "dbebd29d57ab82cb": "我们的价值观",
+          "d0dd6b4fb4cc6c56": "我们以同理心、专业知识和实用技能支持狗狗与家人。",
+          "36810e5decb2fe5a": "以理解和善意为基础的训练",
+          "1672b4f9127dfa9f": "一起练习可以用于日常生活的实用技能。",
+          "0af20f926cab7df5": "准备好和我们一起开启训练了吗？",
+          "d16e0501c01b540b": "和 June 分享狗狗的需要、目标及遇到的困难。",
+          "e2264583f73429ab": "关于 June Lim 与训练方式"
+        }
+      }
+    },
+    {
+      "id": "copy-pricing",
+      "kind": "copy",
+      "slug": "pricing",
+      "values": {
+        "shared": {
+          "fields": {
+            "b4f4db4b5e7abe6b": [
+              {
+                "file": "src/pages.js",
+                "line": 247,
+                "location": "/pricing/"
+              }
+            ],
+            "0c704877c54648a3": [
+              {
+                "file": "src/pages.js",
+                "line": 249,
+                "location": "/pricing/"
+              }
+            ],
+            "3639b5d5f8d71549": [
+              {
+                "file": "src/pages.js",
+                "line": 253,
+                "location": "/pricing/"
+              }
+            ],
+            "32d2d69f17fb5053": [
+              {
+                "file": "src/pages.js",
+                "line": 256,
+                "location": "/pricing/"
+              }
+            ],
+            "8fdbd87f5ca0d87e": [
+              {
+                "file": "src/pages.js",
+                "line": 256,
+                "location": "/pricing/"
+              }
+            ],
+            "78977388c09edc06": [
+              {
+                "file": "src/pages.js",
+                "line": 256,
+                "location": "/pricing/"
+              }
+            ],
+            "b2f2d6f4c2a39df4": [
+              {
+                "file": "src/pages.js",
+                "line": 257,
+                "location": "/pricing/"
+              }
+            ],
+            "1dd2fb094ad9a064": [
+              {
+                "file": "src/pages.js",
+                "line": 257,
+                "location": "/pricing/"
+              }
+            ],
+            "46c391de3250a791": [
+              {
+                "file": "src/pages.js",
+                "line": 257,
+                "location": "/pricing/"
+              }
+            ],
+            "f34bb6bf2bb44fd5": [
+              {
+                "file": "src/pages.js",
+                "line": 257,
+                "location": "/pricing/"
+              }
+            ],
+            "68cf598fc68c80ce": [
+              {
+                "file": "src/pages.js",
+                "line": 257,
+                "location": "/pricing/"
+              }
+            ],
+            "64d5a64749c14b57": [
+              {
+                "file": "src/pages.js",
+                "line": 257,
+                "location": "/pricing/"
+              }
+            ],
+            "0765b52318150bcf": [
+              {
+                "file": "src/pages.js",
+                "line": 257,
+                "location": "/pricing/"
+              }
+            ],
+            "db9e70b560cbc9f1": [
+              {
+                "file": "src/pages.js",
+                "line": 259,
+                "location": "/pricing/"
+              }
+            ],
+            "b4407c5690dbf55f": [
+              {
+                "file": "src/pages.js",
+                "line": 260,
+                "location": "/pricing/"
+              }
+            ],
+            "90205dc17532e8ca": [
+              {
+                "file": "src/pages.js",
+                "line": 261,
+                "location": "/pricing/"
+              }
+            ],
+            "0f932aec1af7a635": [
+              {
+                "file": "src/pages.js",
+                "line": 262,
+                "location": "/pricing/"
+              }
+            ],
+            "7c9bb3b0f111c687": [
+              {
+                "file": "src/pages.js",
+                "line": 266,
+                "location": "/pricing/"
+              }
+            ],
+            "b94c637e52769497": [
+              {
+                "file": "src/pages.js",
+                "line": 266,
+                "location": "/pricing/"
+              }
+            ],
+            "3f5b6ed9ec9ff4de": [
+              {
+                "file": "src/pages.js",
+                "line": 267,
+                "location": "/pricing/"
+              }
+            ],
+            "243d0ed055b4944e": [
+              {
+                "file": "src/pages.js",
+                "line": 267,
+                "location": "/pricing/"
+              }
+            ],
+            "e4f989eebe9bb7a9": [
+              {
+                "file": "src/pages.js",
+                "line": 268,
+                "location": "/pricing/"
+              }
+            ],
+            "52a21219e27e39d7": [
+              {
+                "file": "src/pages.js",
+                "line": 268,
+                "location": "/pricing/"
+              }
+            ],
+            "03e397ab92db76ce": [
+              {
+                "file": "src/pages.js",
+                "line": 269,
+                "location": "/pricing/"
+              }
+            ],
+            "9626748a471bcf70": [
+              {
+                "file": "src/pages.js",
+                "line": 269,
+                "location": "/pricing/"
+              }
+            ],
+            "ea367637e4b00c59": [
+              {
+                "file": "src/pages.js",
+                "line": 270,
+                "location": "/pricing/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "b4f4db4b5e7abe6b": "Pricing",
+          "0c704877c54648a3": "Compare the previously listed puppy package and one-to-one session rates for A Smiling Leash in Singapore.",
+          "3639b5d5f8d71549": "60–75 minutes per session",
+          "32d2d69f17fb5053": "Puppy Foundation",
+          "8fdbd87f5ca0d87e": "Best for puppies",
+          "78977388c09edc06": "The programme is listed for puppies aged 2–5 months.",
+          "b2f2d6f4c2a39df4": "Other Programmes",
+          "1dd2fb094ad9a064": "For adolescent and adult dogs",
+          "46c391de3250a791": "Skills and behaviour support",
+          "f34bb6bf2bb44fd5": "Training tailored to your dog’s needs",
+          "68cf598fc68c80ce": "One-to-one sessions",
+          "64d5a64749c14b57": "For a wide range of training goals",
+          "0765b52318150bcf": "Contact June about special requests and the scope of individual sessions.",
+          "db9e70b560cbc9f1": "I have a new puppy",
+          "b4407c5690dbf55f": "I want to build key life skills",
+          "90205dc17532e8ca": "I’m facing specific behaviour challenges",
+          "0f932aec1af7a635": "I want tailored support for my dog",
+          "7c9bb3b0f111c687": "What to Expect",
+          "b94c637e52769497": "A clear, supportive process shaped around your dog’s needs.",
+          "3f5b6ed9ec9ff4de": "Which Option Is Right for You?",
+          "243d0ed055b4944e": "Find a programme based on the goals you want to work on.",
+          "e4f989eebe9bb7a9": "Pricing FAQ",
+          "52a21219e27e39d7": "Answers about fees, sessions and getting started.",
+          "03e397ab92db76ce": "Ready to take the next step?",
+          "9626748a471bcf70": "Discuss your dog’s needs and which programme fits your training goals.",
+          "ea367637e4b00c59": "Dog Training Fees in Singapore"
+        },
+        "zh": {
+          "b4f4db4b5e7abe6b": "训练费用",
+          "0c704877c54648a3": "比较新加坡 A Smiling Leash 原网站所列的幼犬课程套餐与一对一单节训练费用。",
+          "3639b5d5f8d71549": "每节课60至75分钟",
+          "32d2d69f17fb5053": "幼犬基础训练",
+          "8fdbd87f5ca0d87e": "适合幼犬",
+          "78977388c09edc06": "原网站列明课程适合2至5个月大的幼犬。",
+          "b2f2d6f4c2a39df4": "其他课程",
+          "1dd2fb094ad9a064": "适合青少年犬与成年犬",
+          "46c391de3250a791": "技能与行为支持",
+          "f34bb6bf2bb44fd5": "按狗狗的需求调整训练",
+          "68cf598fc68c80ce": "一对一课程",
+          "64d5a64749c14b57": "适合多种训练目标",
+          "0765b52318150bcf": "特殊需求或单节课的具体内容，请联系 June。",
+          "db9e70b560cbc9f1": "我刚养了幼犬",
+          "b4407c5690dbf55f": "我想培养基本生活技能",
+          "90205dc17532e8ca": "我需要解决特定行为困扰",
+          "0f932aec1af7a635": "我希望获得个性化支持",
+          "7c9bb3b0f111c687": "您可以期待什么",
+          "b94c637e52769497": "围绕狗狗需要设计清楚、有指导的训练流程。",
+          "3f5b6ed9ec9ff4de": "哪种训练适合您？",
+          "243d0ed055b4944e": "根据您希望练习的目标选择课程。",
+          "e4f989eebe9bb7a9": "费用常见问题",
+          "52a21219e27e39d7": "了解费用、课程与如何开始。",
+          "03e397ab92db76ce": "准备好踏出下一步了吗？",
+          "9626748a471bcf70": "一起讨论狗狗的需要和适合您目标的课程。",
+          "ea367637e4b00c59": "新加坡犬只训练费用"
+        }
+      }
+    },
+    {
+      "id": "copy-contact",
+      "kind": "copy",
+      "slug": "contact",
+      "values": {
+        "shared": {
+          "fields": {
+            "79c312354c646aa9": [
+              {
+                "file": "src/pages.js",
+                "line": 275,
+                "location": "Contact details"
+              }
+            ],
+            "9e2cac452fdab2f8": [
+              {
+                "file": "src/pages.js",
+                "line": 276,
+                "location": "Contact details"
+              }
+            ],
+            "b3ba10472d5ed597": [
+              {
+                "file": "src/pages.js",
+                "line": 277,
+                "location": "Contact details"
+              }
+            ],
+            "251f924bc59b2a1a": [
+              {
+                "file": "src/contact.js",
+                "line": 15,
+                "location": "/contact-us/"
+              }
+            ],
+            "0e0a1b5f6462eb8c": [
+              {
+                "file": "src/contact.js",
+                "line": 16,
+                "location": "/contact-us/"
+              }
+            ],
+            "e5a583ea169acc2b": [
+              {
+                "file": "src/contact.js",
+                "line": 18,
+                "location": "/contact-us/"
+              }
+            ],
+            "df6b26731e012388": [
+              {
+                "file": "src/contact.js",
+                "line": 18,
+                "location": "/contact-us/"
+              }
+            ],
+            "4ece0e1bb3f4936b": [
+              {
+                "file": "src/contact.js",
+                "line": 19,
+                "location": "/contact-us/"
+              }
+            ],
+            "a561a4ae381b0443": [
+              {
+                "file": "src/contact.js",
+                "line": 20,
+                "location": "/contact-us/"
+              }
+            ],
+            "b824264fba24809f": [
+              {
+                "file": "src/contact.js",
+                "line": 21,
+                "location": "/contact-us/"
+              }
+            ],
+            "e07c93eb27564bcd": [
+              {
+                "file": "src/contact.js",
+                "line": 22,
+                "location": "/contact-us/"
+              }
+            ],
+            "7dc869c35cf171d9": [
+              {
+                "file": "src/contact.js",
+                "line": 23,
+                "location": "/contact-us/"
+              }
+            ],
+            "9193264134aa1ff3": [
+              {
+                "file": "src/contact.js",
+                "line": 27,
+                "location": "/contact-us/"
+              }
+            ],
+            "d528229c2f7a007e": [
+              {
+                "file": "src/contact.js",
+                "line": 28,
+                "location": "/contact-us/"
+              }
+            ],
+            "36e5e2703cc5d592": [
+              {
+                "file": "src/contact.js",
+                "line": 29,
+                "location": "/contact-us/"
+              }
+            ],
+            "159030045dd31ded": [
+              {
+                "file": "src/contact.js",
+                "line": 30,
+                "location": "/contact-us/"
+              }
+            ],
+            "be389625856d0228": [
+              {
+                "file": "src/contact.js",
+                "line": 37,
+                "location": "/contact-us/"
+              }
+            ],
+            "dcb5ceffb0cae596": [
+              {
+                "file": "src/contact.js",
+                "line": 43,
+                "location": "/contact-us/"
+              }
+            ],
+            "b3871611580b0c3b": [
+              {
+                "file": "src/contact.js",
+                "line": 44,
+                "location": "/contact-us/"
+              }
+            ],
+            "454947addde7aade": [
+              {
+                "file": "src/contact.js",
+                "line": 45,
+                "location": "/contact-us/"
+              }
+            ],
+            "342e51b41c495b6a": [
+              {
+                "file": "src/contact.js",
+                "line": 46,
+                "location": "/contact-us/"
+              }
+            ],
+            "92024e183e04468c": [
+              {
+                "file": "src/contact.js",
+                "line": 49,
+                "location": "/contact-us/"
+              }
+            ],
+            "4c25fb690f570e5d": [
+              {
+                "file": "src/contact.js",
+                "line": 49,
+                "location": "/contact-us/"
+              }
+            ],
+            "52fdcbd77b0f26bf": [
+              {
+                "file": "src/contact.js",
+                "line": 49,
+                "location": "/contact-us/"
+              }
+            ],
+            "24782dfa8f936ae4": [
+              {
+                "file": "src/contact.js",
+                "line": 50,
+                "location": "/contact-us/"
+              }
+            ],
+            "dd79f44adf3917b6": [
+              {
+                "file": "src/contact.js",
+                "line": 50,
+                "location": "/contact-us/"
+              }
+            ],
+            "a363d90b00234773": [
+              {
+                "file": "src/contact.js",
+                "line": 50,
+                "location": "/contact-us/"
+              }
+            ],
+            "5ed98f9acf71c2cb": [
+              {
+                "file": "src/contact.js",
+                "line": 51,
+                "location": "/contact-us/"
+              }
+            ],
+            "bafb77ce284738dd": [
+              {
+                "file": "src/contact.js",
+                "line": 51,
+                "location": "/contact-us/"
+              }
+            ],
+            "53439449830ea3f5": [
+              {
+                "file": "src/contact.js",
+                "line": 52,
+                "location": "/contact-us/"
+              }
+            ],
+            "c4eceb12c745c76d": [
+              {
+                "file": "src/contact.js",
+                "line": 52,
+                "location": "/contact-us/"
+              }
+            ],
+            "6457c3e882d06ab2": [
+              {
+                "file": "src/contact.js",
+                "line": 53,
+                "location": "/contact-us/"
+              }
+            ],
+            "6b98e52e6ae07f4e": [
+              {
+                "file": "src/contact.js",
+                "line": 53,
+                "location": "/contact-us/"
+              }
+            ],
+            "38d0873721c69547": [
+              {
+                "file": "src/contact.js",
+                "line": 53,
+                "location": "/contact-us/"
+              }
+            ],
+            "e82a7fbb994f0916": [
+              {
+                "file": "src/contact.js",
+                "line": 54,
+                "location": "/contact-us/"
+              }
+            ],
+            "61137a10396269ae": [
+              {
+                "file": "src/contact.js",
+                "line": 54,
+                "location": "/contact-us/"
+              }
+            ],
+            "923f81738eaf7e8c": [
+              {
+                "file": "src/contact.js",
+                "line": 54,
+                "location": "/contact-us/"
+              }
+            ],
+            "79b43977ccf33664": [
+              {
+                "file": "src/contact.js",
+                "line": 54,
+                "location": "/contact-us/"
+              }
+            ],
+            "25b66302d6956bb2": [
+              {
+                "file": "src/contact.js",
+                "line": 55,
+                "location": "/contact-us/"
+              }
+            ],
+            "9a70b5f90565db71": [
+              {
+                "file": "src/contact.js",
+                "line": 56,
+                "location": "/contact-us/"
+              }
+            ],
+            "3f5ca45d81e24506": [
+              {
+                "file": "src/contact.js",
+                "line": 56,
+                "location": "/contact-us/"
+              }
+            ],
+            "b0903755e5bf6837": [
+              {
+                "file": "src/contact.js",
+                "line": 58,
+                "location": "/contact-us/"
+              }
+            ],
+            "153db62d1b90d17f": [
+              {
+                "file": "src/contact.js",
+                "line": 59,
+                "location": "/contact-us/"
+              }
+            ],
+            "8c8ee07114865295": [
+              {
+                "file": "src/contact.js",
+                "line": 60,
+                "location": "/contact-us/"
+              }
+            ],
+            "17bf36910dbef249": [
+              {
+                "file": "src/contact.js",
+                "line": 60,
+                "location": "/contact-us/"
+              }
+            ],
+            "cd16fc5449f3bc10": [
+              {
+                "file": "src/contact.js",
+                "line": 64,
+                "location": "/contact-us/"
+              }
+            ],
+            "4dc282cf61c675ff": [
+              {
+                "file": "src/contact.js",
+                "line": 64,
+                "location": "/contact-us/"
+              }
+            ],
+            "54835b42a9b34c09": [
+              {
+                "file": "src/contact.js",
+                "line": 65,
+                "location": "/contact-us/"
+              }
+            ],
+            "e78af838735e66c4": [
+              {
+                "file": "src/contact.js",
+                "line": 65,
+                "location": "/contact-us/"
+              }
+            ],
+            "1801d2e17ad7ef6a": [
+              {
+                "file": "src/contact.js",
+                "line": 66,
+                "location": "/contact-us/"
+              }
+            ],
+            "b7b1a94f7433f0de": [
+              {
+                "file": "src/contact.js",
+                "line": 66,
+                "location": "/contact-us/"
+              }
+            ],
+            "e7433701a244efb4": [
+              {
+                "file": "src/contact.js",
+                "line": 69,
+                "location": "/contact-us/"
+              }
+            ],
+            "92bca32338637d9c": [
+              {
+                "file": "src/contact.js",
+                "line": 71,
+                "location": "/contact-us/"
+              }
+            ],
+            "0fe876a39ff8935a": [
+              {
+                "file": "src/contact.js",
+                "line": 71,
+                "location": "/contact-us/"
+              }
+            ],
+            "9f20e539e5c69a80": [
+              {
+                "file": "src/contact.js",
+                "line": 72,
+                "location": "/contact-us/"
+              },
+              {
+                "file": "src/contact.js",
+                "line": 75,
+                "location": "/contact-us/"
+              }
+            ],
+            "5cf63caee9e5eeb9": [
+              {
+                "file": "src/contact.js",
+                "line": 74,
+                "location": "/contact-us/"
+              }
+            ],
+            "6dcc6ce3646163db": [
+              {
+                "file": "src/contact.js",
+                "line": 74,
+                "location": "/contact-us/"
+              }
+            ],
+            "a35f1072481cb24b": [
+              {
+                "file": "src/contact.js",
+                "line": 75,
+                "location": "/contact-us/"
+              }
+            ],
+            "05e32c1efbf5df22": [
+              {
+                "file": "src/contact.js",
+                "line": 75,
+                "location": "/contact-us/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "79c312354c646aa9": "Call A Smiling Leash",
+          "9e2cac452fdab2f8": "Email your question",
+          "b3ba10472d5ed597": "One-to-one training in familiar settings.",
+          "251f924bc59b2a1a": "Contact Us",
+          "0e0a1b5f6462eb8c": "Have a question about training, or ready to help your dog build new skills? Talk to June about one-to-one training in Singapore.",
+          "e5a583ea169acc2b": "Required",
+          "df6b26731e012388": "Optional",
+          "4ece0e1bb3f4936b": "Check the highlighted fields.",
+          "a561a4ae381b0443": "Online submission is unavailable in this preview. Your inquiry has not been sent. Please use email or phone.",
+          "b824264fba24809f": "We couldn’t send your inquiry. Please try again or contact us by email or phone.",
+          "e07c93eb27564bcd": "Sending…",
+          "7dc869c35cf171d9": "Your browser could not carry your entries to the other language. Continue and clear the draft?",
+          "9193264134aa1ff3": "e.g. Michelle Tan",
+          "d528229c2f7a007e": "e.g. hello@example.com",
+          "36e5e2703cc5d592": "e.g. +65 9123 4567",
+          "159030045dd31ded": "Tell us about your dog, your goals or any challenges.",
+          "be389625856d0228": "Select a training interest",
+          "dcb5ceffb0cae596": "Send Us an Inquiry",
+          "b3871611580b0c3b": "Tell us a little about you and your dog.",
+          "454947addde7aade": "Online sending is off in this private preview. To contact A Smiling Leash, use the email or phone details shown here.",
+          "342e51b41c495b6a": "Use email or phone to enquire with JavaScript off.",
+          "92024e183e04468c": "Your name",
+          "4c25fb690f570e5d": "Enter your name.",
+          "52fdcbd77b0f26bf": "Let us know how we can address you.",
+          "24782dfa8f936ae4": "Email address",
+          "dd79f44adf3917b6": "Enter a valid email address.",
+          "a363d90b00234773": "Provide an address where we can reach you.",
+          "5ed98f9acf71c2cb": "Phone number",
+          "bafb77ce284738dd": "Enter a phone number using digits and common phone punctuation.",
+          "53439449830ea3f5": "Training interest",
+          "c4eceb12c745c76d": "Choose an available training option.",
+          "6457c3e882d06ab2": "Your message",
+          "6b98e52e6ae07f4e": "Enter a message about what you need help with.",
+          "38d0873721c69547": "Include your dog’s age and what you’d like help with.",
+          "e82a7fbb994f0916": "A quick note",
+          "61137a10396269ae": "Your details are used to respond to your inquiry.",
+          "923f81738eaf7e8c": "The preview keeps form entries in your browser.",
+          "79b43977ccf33664": "Privacy policy",
+          "25b66302d6956bb2": "Send inquiry",
+          "9a70b5f90565db71": "Get in Touch",
+          "3f5ca45d81e24506": "Reach A Smiling Leash directly by email or phone.",
+          "b0903755e5bf6837": "Email Us",
+          "153db62d1b90d17f": "Call Us",
+          "8c8ee07114865295": "Our Service Area",
+          "17bf36910dbef249": "One-to-one training at home or in familiar settings.",
+          "cd16fc5449f3bc10": "Get in Touch",
+          "4dc282cf61c675ff": "Share your situation using the contact methods on this page.",
+          "54835b42a9b34c09": "Consultation",
+          "e78af838735e66c4": "Discuss your dog, your goals and what may help.",
+          "1801d2e17ad7ef6a": "Personalised Next Steps",
+          "b7b1a94f7433f0de": "Talk through which kind of training could suit your needs.",
+          "e7433701a244efb4": "Contact A Smiling Leash for Dog Training",
+          "92bca32338637d9c": "Contact",
+          "0fe876a39ff8935a": "Us",
+          "9f20e539e5c69a80": "View FAQ",
+          "5cf63caee9e5eeb9": "What Happens Next?",
+          "6dcc6ce3646163db": "Here’s how you can get started with personalised training.",
+          "a35f1072481cb24b": "Have a Question?",
+          "05e32c1efbf5df22": "Find answers about training, programme choices and pricing."
+        },
+        "zh": {
+          "79c312354c646aa9": "致电 A Smiling Leash",
+          "9e2cac452fdab2f8": "通过电子邮箱咨询",
+          "b3ba10472d5ed597": "在熟悉的环境进行一对一训练。",
+          "251f924bc59b2a1a": "联系我们",
+          "0e0a1b5f6462eb8c": "想了解训练课程，或帮助狗狗建立新技能？欢迎向 June 咨询新加坡一对一训练。",
+          "e5a583ea169acc2b": "必填",
+          "df6b26731e012388": "选填",
+          "4ece0e1bb3f4936b": "请检查标出的字段。",
+          "a561a4ae381b0443": "预览版暂不接受在线提交，您的咨询未发送。请通过电子邮箱或电话联系。",
+          "b824264fba24809f": "咨询未能提交。请重试，或通过电子邮箱或电话联系。",
+          "e07c93eb27564bcd": "正在提交…",
+          "7dc869c35cf171d9": "浏览器无法在切换语言时保留已填内容。是否继续并清除草稿？",
+          "9193264134aa1ff3": "例如：陈小明",
+          "d528229c2f7a007e": "例如：hello@example.com",
+          "36e5e2703cc5d592": "例如：+65 9123 4567",
+          "159030045dd31ded": "请告诉我们狗狗的情况、您的目标或遇到的困难。",
+          "be389625856d0228": "请选择感兴趣的训练",
+          "dcb5ceffb0cae596": "发送咨询",
+          "b3871611580b0c3b": "请简单介绍您和狗狗的情况。",
+          "454947addde7aade": "私有预览版未开启在线发送。如需联系 A Smiling Leash，请使用此页所列的电子邮箱或电话。",
+          "342e51b41c495b6a": "在浏览器停用 JavaScript 时，请通过电子邮箱或电话咨询。",
+          "92024e183e04468c": "姓名",
+          "4c25fb690f570e5d": "请输入您的姓名。",
+          "52fdcbd77b0f26bf": "请告诉我们如何称呼您。",
+          "24782dfa8f936ae4": "电子邮箱",
+          "dd79f44adf3917b6": "请输入有效的电子邮箱地址。",
+          "a363d90b00234773": "请提供方便联系您的邮箱。",
+          "5ed98f9acf71c2cb": "电话",
+          "bafb77ce284738dd": "请输入由数字和常用电话符号组成的电话号码。",
+          "53439449830ea3f5": "感兴趣的训练",
+          "c4eceb12c745c76d": "请选择列表中的训练项目。",
+          "6457c3e882d06ab2": "您的留言",
+          "6b98e52e6ae07f4e": "请留言说明您需要的帮助。",
+          "38d0873721c69547": "请说明狗狗的年龄和您需要的帮助。",
+          "e82a7fbb994f0916": "温馨提示",
+          "61137a10396269ae": "您提供的信息将用于回复咨询。",
+          "923f81738eaf7e8c": "预览版的表单内容保留在您的浏览器中。",
+          "79b43977ccf33664": "隐私政策",
+          "25b66302d6956bb2": "提交咨询",
+          "9a70b5f90565db71": "联系我们",
+          "3f5ca45d81e24506": "通过电子邮件或电话直接联系 A Smiling Leash。",
+          "b0903755e5bf6837": "发送邮件",
+          "153db62d1b90d17f": "致电我们",
+          "8c8ee07114865295": "服务地区",
+          "17bf36910dbef249": "在家中或熟悉的环境进行一对一训练。",
+          "cd16fc5449f3bc10": "与我们联系",
+          "4dc282cf61c675ff": "通过本页的联系方式告诉我们您的情况。",
+          "54835b42a9b34c09": "讨论需求",
+          "e78af838735e66c4": "讨论狗狗的情况、您的目标和可提供的帮助。",
+          "1801d2e17ad7ef6a": "个性化下一步",
+          "b7b1a94f7433f0de": "一起了解适合您需求的训练方式。",
+          "e7433701a244efb4": "联系 A Smiling Leash 咨询犬只训练",
+          "92bca32338637d9c": "联系",
+          "0fe876a39ff8935a": "我们",
+          "9f20e539e5c69a80": "查看常见问题",
+          "5cf63caee9e5eeb9": "接下来会怎样？",
+          "6dcc6ce3646163db": "了解如何开始个性化训练。",
+          "a35f1072481cb24b": "有疑问吗？",
+          "05e32c1efbf5df22": "查找有关训练、课程选择及费用的解答。"
+        }
+      }
+    },
+    {
+      "id": "copy-faq",
+      "kind": "copy",
+      "slug": "faq",
+      "values": {
+        "shared": {
+          "fields": {
+            "274c8e336d3aa81f": [
+              {
+                "file": "src/pages.js",
+                "line": 282,
+                "location": "/faq/"
+              }
+            ],
+            "0c0b94f86ef5271f": [
+              {
+                "file": "src/pages.js",
+                "line": 284,
+                "location": "/faq/"
+              }
+            ],
+            "dbca648907dca393": [
+              {
+                "file": "src/pages.js",
+                "line": 285,
+                "location": "/faq/"
+              }
+            ],
+            "cbf095988b7dee52": [
+              {
+                "file": "src/pages.js",
+                "line": 291,
+                "location": "/faq/"
+              }
+            ],
+            "a6772686c92643da": [
+              {
+                "file": "src/pages.js",
+                "line": 291,
+                "location": "/faq/"
+              }
+            ],
+            "92c4bf0629c93f1f": [
+              {
+                "file": "src/pages.js",
+                "line": 291,
+                "location": "/faq/"
+              }
+            ],
+            "e223281603ec42bc": [
+              {
+                "file": "src/pages.js",
+                "line": 292,
+                "location": "/faq/"
+              }
+            ],
+            "7adc9d7d2eb4582e": [
+              {
+                "file": "src/pages.js",
+                "line": 292,
+                "location": "/faq/"
+              }
+            ],
+            "1b7370fc47e956af": [
+              {
+                "file": "src/pages.js",
+                "line": 292,
+                "location": "/faq/"
+              }
+            ],
+            "ab9eca25537dcd1a": [
+              {
+                "file": "src/pages.js",
+                "line": 293,
+                "location": "/faq/"
+              }
+            ],
+            "bf9009885f139cab": [
+              {
+                "file": "src/pages.js",
+                "line": 293,
+                "location": "/faq/"
+              }
+            ],
+            "d806901f1b95d799": [
+              {
+                "file": "src/pages.js",
+                "line": 293,
+                "location": "/faq/"
+              }
+            ],
+            "27cbf913ddc0e296": [
+              {
+                "file": "src/pages.js",
+                "line": 303,
+                "location": "/faq/"
+              }
+            ],
+            "1d0429c3d03eceb6": [
+              {
+                "file": "src/pages.js",
+                "line": 303,
+                "location": "/faq/"
+              }
+            ],
+            "59b73c32aaa0acad": [
+              {
+                "file": "src/pages.js",
+                "line": 304,
+                "location": "/faq/"
+              }
+            ],
+            "b09cecb6bc284651": [
+              {
+                "file": "src/pages.js",
+                "line": 304,
+                "location": "/faq/"
+              }
+            ],
+            "0d1aa97d4006ed33": [
+              {
+                "file": "src/pages.js",
+                "line": 304,
+                "location": "/faq/"
+              }
+            ],
+            "0e61021b0806a074": [
+              {
+                "file": "src/pages.js",
+                "line": 304,
+                "location": "/faq/"
+              }
+            ],
+            "04633d6dda7c07a5": [
+              {
+                "file": "src/pages.js",
+                "line": 304,
+                "location": "/faq/"
+              }
+            ],
+            "214fe215a28ea926": [
+              {
+                "file": "src/pages.js",
+                "line": 304,
+                "location": "/faq/"
+              }
+            ],
+            "a01f0603c9bbfd75": [
+              {
+                "file": "src/pages.js",
+                "line": 305,
+                "location": "/faq/"
+              }
+            ],
+            "a2756b62ae4072d7": [
+              {
+                "file": "src/pages.js",
+                "line": 308,
+                "location": "/faq/"
+              }
+            ],
+            "134b07287646cb22": [
+              {
+                "file": "src/pages.js",
+                "line": 308,
+                "location": "/faq/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "274c8e336d3aa81f": "FAQ",
+          "0c0b94f86ef5271f": "Frequently Asked Questions",
+          "dbca648907dca393": "Find clear answers about our science-based, positive training approach, programmes and services at A Smiling Leash.",
+          "cbf095988b7dee52": "Reward and reinforce behaviours you want to see.",
+          "a6772686c92643da": "Understand the circumstances around a behaviour.",
+          "92c4bf0629c93f1f": "Build skills through guided practice.",
+          "e223281603ec42bc": "Make useful skills easier to repeat.",
+          "7adc9d7d2eb4582e": "Make room for the dog to learn at its own pace.",
+          "1b7370fc47e956af": "Practise skills in familiar situations.",
+          "ab9eca25537dcd1a": "Show your dog which behaviour works.",
+          "bf9009885f139cab": "Reward the desired behaviour.",
+          "d806901f1b95d799": "Build consistent routines.",
+          "27cbf913ddc0e296": "Talk to Our Training Team",
+          "1d0429c3d03eceb6": "Have a question about your dog or which programme may suit you? Contact June to discuss your needs.",
+          "59b73c32aaa0acad": "Our Approach to Training",
+          "b09cecb6bc284651": "Science-Based & Humane",
+          "0d1aa97d4006ed33": "Owner Participation",
+          "0e61021b0806a074": "Personalised Support",
+          "04633d6dda7c07a5": "Positive Reinforcement",
+          "214fe215a28ea926": "About our training",
+          "a01f0603c9bbfd75": "Dog Training Frequently Asked Questions",
+          "a2756b62ae4072d7": "Still have questions?",
+          "134b07287646cb22": "Tell us about your dog, your goals and any concerns."
+        },
+        "zh": {
+          "274c8e336d3aa81f": "常见问题",
+          "0c0b94f86ef5271f": "常见问题",
+          "dbca648907dca393": "了解 A Smiling Leash 以科学为基础的正向训练方法、课程与服务。",
+          "cbf095988b7dee52": "奖励和强化期望行为。",
+          "a6772686c92643da": "了解行为出现时的情境。",
+          "92c4bf0629c93f1f": "通过指导练习建立技能。",
+          "e223281603ec42bc": "让狗狗更容易重复实用技能。",
+          "7adc9d7d2eb4582e": "让狗狗按自己的节奏学习。",
+          "1b7370fc47e956af": "在熟悉的场景练习技能。",
+          "ab9eca25537dcd1a": "让狗狗知道哪些行为有效。",
+          "bf9009885f139cab": "奖励期望行为。",
+          "d806901f1b95d799": "建立一致的日常习惯。",
+          "27cbf913ddc0e296": "与训练师交流",
+          "1d0429c3d03eceb6": "想了解狗狗适合哪项课程？请联系 June 讨论您的需要。",
+          "59b73c32aaa0acad": "我们的训练方法",
+          "b09cecb6bc284651": "科学与善意",
+          "0d1aa97d4006ed33": "主人参与",
+          "0e61021b0806a074": "个性化支持",
+          "04633d6dda7c07a5": "正向强化",
+          "214fe215a28ea926": "了解训练方法",
+          "a01f0603c9bbfd75": "犬只训练常见问题",
+          "a2756b62ae4072d7": "还有疑问吗？",
+          "134b07287646cb22": "请告诉我们狗狗的情况、您的目标与顾虑。"
+        }
+      }
+    },
+    {
+      "id": "copy-resources",
+      "kind": "copy",
+      "slug": "resources",
+      "values": {
+        "shared": {
+          "fields": {
+            "af4c06d4c721e10f": [
+              {
+                "file": "src/pages.js",
+                "line": 313,
+                "location": "/resources/"
+              }
+            ],
+            "fa2628e5b0656f44": [
+              {
+                "file": "src/pages.js",
+                "line": 315,
+                "location": "/resources/"
+              }
+            ],
+            "f1a0668017a83f7d": [
+              {
+                "file": "src/pages.js",
+                "line": 323,
+                "location": "/resources/"
+              }
+            ],
+            "faca1cbbdd7800e6": [
+              {
+                "file": "src/pages.js",
+                "line": 323,
+                "location": "/resources/"
+              }
+            ],
+            "6b719844b940b5f8": [
+              {
+                "file": "src/pages.js",
+                "line": 323,
+                "location": "/resources/"
+              }
+            ],
+            "cdd891bf8dd0bb71": [
+              {
+                "file": "src/pages.js",
+                "line": 324,
+                "location": "/resources/"
+              }
+            ],
+            "eadb46ee30f0aa7d": [
+              {
+                "file": "src/pages.js",
+                "line": 327,
+                "location": "/resources/"
+              }
+            ],
+            "c90b9bba70804dc9": [
+              {
+                "file": "src/pages.js",
+                "line": 329,
+                "location": "/resources/"
+              }
+            ],
+            "89d600d50a7b772a": [
+              {
+                "file": "src/pages.js",
+                "line": 329,
+                "location": "/resources/"
+              }
+            ],
+            "f46279b6bd95bff2": [
+              {
+                "file": "src/pages.js",
+                "line": 330,
+                "location": "/resources/"
+              }
+            ],
+            "52fa364fef526702": [
+              {
+                "file": "src/pages.js",
+                "line": 330,
+                "location": "/resources/"
+              }
+            ],
+            "2085cff819eda216": [
+              {
+                "file": "src/pages.js",
+                "line": 331,
+                "location": "/resources/"
+              }
+            ],
+            "b236bbf0da4bc63b": [
+              {
+                "file": "src/pages.js",
+                "line": 331,
+                "location": "/resources/"
+              }
+            ],
+            "991221b23592f816": [
+              {
+                "file": "src/pages.js",
+                "line": 332,
+                "location": "/resources/"
+              }
+            ],
+            "718bb9b57848530f": [
+              {
+                "file": "src/pages.js",
+                "line": 332,
+                "location": "/resources/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "af4c06d4c721e10f": "Resources",
+          "fa2628e5b0656f44": "Curated websites and practical videos to help you understand your dog and build a kinder, more confident partnership.",
+          "f1a0668017a83f7d": "External only",
+          "faca1cbbdd7800e6": "Video",
+          "6b719844b940b5f8": "Website",
+          "cdd891bf8dd0bb71": "Open external resource",
+          "eadb46ee30f0aa7d": "Dog Training Websites and Videos",
+          "c90b9bba70804dc9": "Websites",
+          "89d600d50a7b772a": "Science-informed reading about dog behaviour, wellbeing and training.",
+          "f46279b6bd95bff2": "Videos",
+          "52fa364fef526702": "Practical demonstrations of kind, science-based training approaches.",
+          "2085cff819eda216": "A note about these resources",
+          "b236bbf0da4bc63b": "These third-party materials are for further learning. For advice specific to your dog, speak with June.",
+          "991221b23592f816": "Ready to get personalised support?",
+          "718bb9b57848530f": "Talk with June about your dog, your goals and the support you’re looking for."
+        },
+        "zh": {
+          "af4c06d4c721e10f": "学习资源",
+          "fa2628e5b0656f44": "浏览精选网站和实用视频，更好地了解狗狗，建立友善且互信的关系。",
+          "f1a0668017a83f7d": "仅限外部观看",
+          "faca1cbbdd7800e6": "视频",
+          "6b719844b940b5f8": "网站",
+          "cdd891bf8dd0bb71": "打开外部资源",
+          "eadb46ee30f0aa7d": "犬只训练网站与视频",
+          "c90b9bba70804dc9": "网站",
+          "89d600d50a7b772a": "关于犬只行为、福祉与训练的科学阅读资料。",
+          "f46279b6bd95bff2": "视频",
+          "52fa364fef526702": "以善意和科学为基础的实用训练示范。",
+          "2085cff819eda216": "关于这些资源",
+          "b236bbf0da4bc63b": "第三方资料适合进一步学习。若需要针对您家狗狗的建议，请咨询 June。",
+          "991221b23592f816": "需要个性化训练支持吗？",
+          "718bb9b57848530f": "和 June 聊聊狗狗的情况、您的目标以及所需的支持。"
+        }
+      }
+    },
+    {
+      "id": "copy-privacy",
+      "kind": "copy",
+      "slug": "privacy",
+      "values": {
+        "shared": {
+          "fields": {
+            "09d80d59b27cedea": [
+              {
+                "file": "src/pages.js",
+                "line": 338,
+                "location": "/privacy/"
+              }
+            ],
+            "198a399b10bd3ca9": [
+              {
+                "file": "src/pages.js",
+                "line": 340,
+                "location": "/privacy/"
+              }
+            ],
+            "f010aebf54f1fad3": [
+              {
+                "file": "src/pages.js",
+                "line": 342,
+                "location": "/privacy/"
+              }
+            ],
+            "d3089e15ab13b27f": [
+              {
+                "file": "src/pages.js",
+                "line": 342,
+                "location": "/privacy/"
+              }
+            ],
+            "76f77f42762b401c": [
+              {
+                "file": "src/pages.js",
+                "line": 343,
+                "location": "/privacy/"
+              }
+            ],
+            "f08286ad6c4c8933": [
+              {
+                "file": "src/pages.js",
+                "line": 343,
+                "location": "/privacy/"
+              }
+            ],
+            "e3e318f9c0237b02": [
+              {
+                "file": "src/pages.js",
+                "line": 344,
+                "location": "/privacy/"
+              }
+            ],
+            "16311dfb665acb7b": [
+              {
+                "file": "src/pages.js",
+                "line": 344,
+                "location": "/privacy/"
+              }
+            ],
+            "92db318ad2dca7b0": [
+              {
+                "file": "src/pages.js",
+                "line": 345,
+                "location": "/privacy/"
+              }
+            ],
+            "bf7dbd092de67a79": [
+              {
+                "file": "src/pages.js",
+                "line": 345,
+                "location": "/privacy/"
+              }
+            ],
+            "12ae39239587250d": [
+              {
+                "file": "src/pages.js",
+                "line": 346,
+                "location": "/privacy/"
+              }
+            ],
+            "6104ff9d95161f17": [
+              {
+                "file": "src/pages.js",
+                "line": 346,
+                "location": "/privacy/"
+              }
+            ],
+            "ede5dbf9f2538634": [
+              {
+                "file": "src/pages.js",
+                "line": 347,
+                "location": "/privacy/"
+              }
+            ],
+            "f4a4fe53878f10c2": [
+              {
+                "file": "src/pages.js",
+                "line": 347,
+                "location": "/privacy/"
+              }
+            ],
+            "251f924bc59b2a1a": [
+              {
+                "file": "src/pages.js",
+                "line": 348,
+                "location": "/privacy/"
+              }
+            ],
+            "bb8dae9d3f7aeba4": [
+              {
+                "file": "src/pages.js",
+                "line": 348,
+                "location": "/privacy/"
+              }
+            ],
+            "86a4c1fb44f52c56": [
+              {
+                "file": "src/pages.js",
+                "line": 350,
+                "location": "/privacy/"
+              }
+            ],
+            "ffa575796c6e590e": [
+              {
+                "file": "src/pages.js",
+                "line": 352,
+                "location": "/privacy/"
+              },
+              {
+                "file": "src/pages.js",
+                "line": 352,
+                "location": "/privacy/"
+              }
+            ],
+            "f0be1ddd74328c7e": [
+              {
+                "file": "src/pages.js",
+                "line": 353,
+                "location": "/privacy/"
+              }
+            ],
+            "937200bcbb269b7e": [
+              {
+                "file": "src/pages.js",
+                "line": 355,
+                "location": "/privacy/"
+              }
+            ],
+            "4afdecebf04def7b": [
+              {
+                "file": "src/pages.js",
+                "line": 355,
+                "location": "/privacy/"
+              }
+            ],
+            "6988817e972e6f9e": [
+              {
+                "file": "src/pages.js",
+                "line": 356,
+                "location": "/privacy/"
+              }
+            ],
+            "78b646269a2e2cf2": [
+              {
+                "file": "src/pages.js",
+                "line": 356,
+                "location": "/privacy/"
+              }
+            ],
+            "e5363df85356cc69": [
+              {
+                "file": "src/pages.js",
+                "line": 356,
+                "location": "/privacy/"
+              }
+            ],
+            "492c2c61b5da628f": [
+              {
+                "file": "src/pages.js",
+                "line": 356,
+                "location": "/privacy/"
+              }
+            ],
+            "f6aae01a62bfead4": [
+              {
+                "file": "src/pages.js",
+                "line": 359,
+                "location": "/privacy/"
+              }
+            ],
+            "54f577baae63e9c5": [
+              {
+                "file": "src/pages.js",
+                "line": 359,
+                "location": "/privacy/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "09d80d59b27cedea": "Privacy Policy",
+          "198a399b10bd3ca9": "Learn how information entered in the private A Smiling Leash preview is handled. The public privacy policy is pending review.",
+          "f010aebf54f1fad3": "Information We Collect",
+          "d3089e15ab13b27f": "The preview form has fields for a name, email address, optional phone number, training interest and a message. Your entries stay in your browser. The website code does not send them to the inquiry receiver in this preview.",
+          "76f77f42762b401c": "How We Use Information",
+          "f08286ad6c4c8933": "The form uses your entries to check formatting and required fields. The preview website does not run its own analytics.",
+          "e3e318f9c0237b02": "Contact Forms",
+          "16311dfb665acb7b": "Online sending is disabled in the private preview. You can use the email or phone link to contact A Smiling Leash through an app on your device.",
+          "92db318ad2dca7b0": "Data Retention",
+          "bf7dbd092de67a79": "If you change language while editing a draft, the tab temporarily holds it to fill the other language version. The temporary copy is cleared when the destination form opens. Public retention terms are pending review.",
+          "12ae39239587250d": "Third-Party Links",
+          "6104ff9d95161f17": "The Resources page includes links to independent websites and video hosts. Those sites provide their own privacy information.",
+          "ede5dbf9f2538634": "Your Rights and Choices",
+          "f4a4fe53878f10c2": "You can edit or abandon a draft, choose email or phone instead, or contact A Smiling Leash with a question about your information. The public policy is still in review.",
+          "251f924bc59b2a1a": "Contact Us",
+          "bb8dae9d3f7aeba4": "If you have a privacy question about this preview, use the contact details below.",
+          "86a4c1fb44f52c56": "Privacy Policy and Preview Data Handling",
+          "ffa575796c6e590e": "On this page",
+          "f0be1ddd74328c7e": "Private preview · Public policy pending review",
+          "937200bcbb269b7e": "Preview data",
+          "4afdecebf04def7b": "You can explore the form without submitting an inquiry.",
+          "6988817e972e6f9e": "Review your draft",
+          "78b646269a2e2cf2": "Correct your entries",
+          "e5363df85356cc69": "Leave the form",
+          "492c2c61b5da628f": "Ask a question",
+          "f6aae01a62bfead4": "Have a privacy question?",
+          "54f577baae63e9c5": "Contact A Smiling Leash about information handling in this preview."
+        },
+        "zh": {
+          "09d80d59b27cedea": "隐私政策",
+          "198a399b10bd3ca9": "了解 A Smiling Leash 私有预览版如何处理输入的信息。面向公众的隐私政策尚待审阅。",
+          "f010aebf54f1fad3": "我们收集的信息",
+          "d3089e15ab13b27f": "预览表单包括姓名、电子邮箱、选填电话、训练兴趣和留言字段。输入内容保留在浏览器中。本预览的网站代码不会将这些内容发送给咨询接收端。",
+          "76f77f42762b401c": "信息使用方式",
+          "f08286ad6c4c8933": "表单使用您输入的内容检查格式和必填字段。预览网站本身未运行网站分析。",
+          "e3e318f9c0237b02": "联系表单",
+          "16311dfb665acb7b": "私有预览版未开启在线提交。您可以使用邮件或电话链接，通过设备上的应用联系 A Smiling Leash。",
+          "92db318ad2dca7b0": "信息保留",
+          "bf7dbd092de67a79": "如果填写途中切换语言，当前标签页会临时保存内容，用于填写另一语言版本。打开目标表单时会清除临时副本。面向公众的信息保留条款尚待审阅。",
+          "12ae39239587250d": "第三方链接",
+          "6104ff9d95161f17": "学习资源页面包含独立网站和视频平台的链接。这些网站各自提供隐私信息。",
+          "ede5dbf9f2538634": "您的权利与选择",
+          "f4a4fe53878f10c2": "您可以修改或退出草稿、改用邮件或电话联系，也可以向 A Smiling Leash 咨询信息处理问题。面向公众的政策仍在审阅中。",
+          "251f924bc59b2a1a": "联系我们",
+          "bb8dae9d3f7aeba4": "如对本预览有隐私相关疑问，请使用下方联系方式。",
+          "86a4c1fb44f52c56": "隐私政策与预览数据处理",
+          "ffa575796c6e590e": "本页目录",
+          "f0be1ddd74328c7e": "私有预览 · 公开政策待审阅",
+          "937200bcbb269b7e": "预览数据",
+          "4afdecebf04def7b": "您可以浏览和试用表单，不会提交咨询。",
+          "6988817e972e6f9e": "查看草稿",
+          "78b646269a2e2cf2": "修改输入",
+          "e5363df85356cc69": "退出表单",
+          "492c2c61b5da628f": "提出疑问",
+          "f6aae01a62bfead4": "有隐私相关问题吗？",
+          "54f577baae63e9c5": "联系 A Smiling Leash，了解本预览的信息处理。"
+        }
+      }
+    },
+    {
+      "id": "copy-utility",
+      "kind": "copy",
+      "slug": "utility",
+      "values": {
+        "shared": {
+          "fields": {
+            "e8b12bc374b08621": [
+              {
+                "file": "src/pages.js",
+                "line": 365,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "34b2ea0d607f7aff": [
+              {
+                "file": "src/pages.js",
+                "line": 365,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "b2433bc02e125518": [
+              {
+                "file": "src/pages.js",
+                "line": 365,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "e1a2cf2dd701038d": [
+              {
+                "file": "src/pages.js",
+                "line": 366,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "40803032d692d95f": [
+              {
+                "file": "src/pages.js",
+                "line": 366,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "827d7848e8959a4f": [
+              {
+                "file": "src/pages.js",
+                "line": 366,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "a66f36b12a8c9b21": [
+              {
+                "file": "src/pages.js",
+                "line": 369,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "247a6a7da0280538": [
+              {
+                "file": "src/pages.js",
+                "line": 369,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "69068b1f6d2891da": [
+              {
+                "file": "src/pages.js",
+                "line": 369,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "e03dbc0af4bbc016": [
+              {
+                "file": "src/pages.js",
+                "line": 372,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "06742419d7334303": [
+              {
+                "file": "src/pages.js",
+                "line": 372,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "5fc5830ec6a567a2": [
+              {
+                "file": "src/pages.js",
+                "line": 372,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "544e1e9f92437e4e": [
+              {
+                "file": "src/pages.js",
+                "line": 373,
+                "location": "/thank-you/ and 404"
+              }
+            ],
+            "9a71cec7d32c5db6": [
+              {
+                "file": "src/pages.js",
+                "line": 373,
+                "location": "/thank-you/ and 404"
+              }
+            ]
+          }
+        },
+        "en": {
+          "e8b12bc374b08621": "Page not found",
+          "34b2ea0d607f7aff": "Thank you for your inquiry",
+          "b2433bc02e125518": "Consultation inquiries",
+          "e1a2cf2dd701038d": "Sorry, we couldn’t find the page you’re looking for. It may have been moved or removed.",
+          "40803032d692d95f": "We have received your inquiry. We’ll use the contact details you shared to follow up.",
+          "827d7848e8959a4f": "To start an inquiry, visit the contact page.",
+          "a66f36b12a8c9b21": "Back to Home",
+          "247a6a7da0280538": "Return to Home",
+          "69068b1f6d2891da": "View services",
+          "e03dbc0af4bbc016": "Need to reach us sooner?",
+          "06742419d7334303": "Contact A Smiling Leash directly by email or phone.",
+          "5fc5830ec6a567a2": "Email us",
+          "544e1e9f92437e4e": "Ready to help your dog thrive?",
+          "9a71cec7d32c5db6": "Tell us about your dog and what you’d like to work on together."
+        },
+        "zh": {
+          "e8b12bc374b08621": "页面未找到",
+          "34b2ea0d607f7aff": "感谢您的咨询",
+          "b2433bc02e125518": "咨询申请",
+          "e1a2cf2dd701038d": "抱歉，找不到您要访问的页面。该页面可能已迁移或移除。",
+          "40803032d692d95f": "我们已收到您的咨询，并将通过您提供的联系方式跟进。",
+          "827d7848e8959a4f": "请前往联系页面发起咨询。",
+          "a66f36b12a8c9b21": "返回首页",
+          "247a6a7da0280538": "返回首页",
+          "69068b1f6d2891da": "查看训练服务",
+          "e03dbc0af4bbc016": "需要联系我们吗？",
+          "06742419d7334303": "通过电子邮箱或电话直接联系 A Smiling Leash。",
+          "5fc5830ec6a567a2": "发送邮件",
+          "544e1e9f92437e4e": "准备好帮助狗狗建立新技能了吗？",
+          "9a71cec7d32c5db6": "告诉我们狗狗的情况，以及您想一起练习的内容。"
+        }
+      }
+    },
+    {
+      "id": "copy-navigation",
+      "kind": "copy",
+      "slug": "navigation",
+      "values": {
+        "shared": {
+          "fields": {
+            "f0313219ffcf57d6": [
+              {
+                "file": "src/layout.js",
+                "line": 60,
+                "location": "Shared CTA"
+              }
+            ],
+            "6fd1707c1face050": [
+              {
+                "file": "src/layout.js",
+                "line": 61,
+                "location": "Shared CTA"
+              }
+            ],
+            "fd8e4b1d2c74d51a": [
+              {
+                "file": "src/layout.js",
+                "line": 62,
+                "location": "Shared CTA"
+              }
+            ],
+            "65a51b55d537260b": [
+              {
+                "file": "src/layout.js",
+                "line": 63,
+                "location": "Shared CTA"
+              }
+            ],
+            "72bb4bcb99cc5a03": [
+              {
+                "file": "src/layout.js",
+                "line": 64,
+                "location": "Shared CTA"
+              }
+            ],
+            "c90b9bba70804dc9": [
+              {
+                "file": "src/layout.js",
+                "line": 82,
+                "location": "Header"
+              }
+            ],
+            "f46279b6bd95bff2": [
+              {
+                "file": "src/layout.js",
+                "line": 83,
+                "location": "Header"
+              }
+            ],
+            "2f40841bde4c724b": [
+              {
+                "file": "src/layout.js",
+                "line": 86,
+                "location": "Header"
+              }
+            ],
+            "3b91a43396cc3347": [
+              {
+                "file": "src/layout.js",
+                "line": 86,
+                "location": "Header"
+              }
+            ],
+            "6175ec075cba3007": [
+              {
+                "file": "src/layout.js",
+                "line": 95,
+                "location": "Header"
+              }
+            ],
+            "1dae59f4ce5c8f34": [
+              {
+                "file": "src/layout.js",
+                "line": 95,
+                "location": "Header"
+              }
+            ],
+            "2f05a1c8ad2aca61": [
+              {
+                "file": "src/layout.js",
+                "line": 96,
+                "location": "Header"
+              }
+            ],
+            "5f387cbafc3c6513": [
+              {
+                "file": "src/layout.js",
+                "line": 97,
+                "location": "Header"
+              }
+            ],
+            "527aadbda5e2c05f": [
+              {
+                "file": "src/layout.js",
+                "line": 98,
+                "location": "Header"
+              }
+            ],
+            "95bc461b1fc12661": [
+              {
+                "file": "src/layout.js",
+                "line": 101,
+                "location": "Header"
+              }
+            ],
+            "2e77563bf31ec5d8": [
+              {
+                "file": "src/layout.js",
+                "line": 103,
+                "location": "Header"
+              },
+              {
+                "file": "src/layout.js",
+                "line": 105,
+                "location": "Header"
+              },
+              {
+                "file": "src/layout.js",
+                "line": 107,
+                "location": "Header"
+              }
+            ],
+            "5421b3eb1f7fcb68": [
+              {
+                "file": "src/layout.js",
+                "line": 105,
+                "location": "Header"
+              }
+            ],
+            "e6398d937b577fbe": [
+              {
+                "file": "src/layout.js",
+                "line": 106,
+                "location": "Header"
+              },
+              {
+                "file": "src/layout.js",
+                "line": 107,
+                "location": "Header"
+              }
+            ],
+            "335c3232a31ba0b0": [
+              {
+                "file": "src/layout.js",
+                "line": 114,
+                "location": "Footer"
+              }
+            ],
+            "5783db27531991ff": [
+              {
+                "file": "src/layout.js",
+                "line": 115,
+                "location": "Footer"
+              }
+            ],
+            "201bdfc4ecb882f6": [
+              {
+                "file": "src/layout.js",
+                "line": 115,
+                "location": "Footer"
+              }
+            ],
+            "1989cf39e5e7b3f2": [
+              {
+                "file": "src/layout.js",
+                "line": 116,
+                "location": "Footer"
+              }
+            ],
+            "41df936a8a642124": [
+              {
+                "file": "src/layout.js",
+                "line": 116,
+                "location": "Footer"
+              }
+            ],
+            "9a70b5f90565db71": [
+              {
+                "file": "src/layout.js",
+                "line": 117,
+                "location": "Footer"
+              }
+            ],
+            "8dc620e3e9f01189": [
+              {
+                "file": "src/layout.js",
+                "line": 117,
+                "location": "Footer"
+              }
+            ],
+            "b65e13ea36b051f0": [
+              {
+                "file": "src/layout.js",
+                "line": 118,
+                "location": "Footer"
+              }
+            ],
+            "09d80d59b27cedea": [
+              {
+                "file": "src/layout.js",
+                "line": 118,
+                "location": "Footer"
+              }
+            ],
+            "835826ff85c4a21b": [
+              {
+                "file": "src/layout.js",
+                "line": 122,
+                "location": "Breadcrumbs"
+              }
+            ],
+            "247c6b9c227c76b9": [
+              {
+                "file": "src/layout.js",
+                "line": 123,
+                "location": "Breadcrumbs"
+              }
+            ],
+            "bfcb9e6e20095013": [
+              {
+                "file": "src/layout.js",
+                "line": 125,
+                "location": "Breadcrumbs"
+              }
+            ]
+          }
+        },
+        "en": {
+          "f0313219ffcf57d6": "Request a consultation",
+          "6fd1707c1face050": "Explore services",
+          "fd8e4b1d2c74d51a": "View pricing",
+          "65a51b55d537260b": "Contact us",
+          "72bb4bcb99cc5a03": "Back to home",
+          "c90b9bba70804dc9": "Websites",
+          "f46279b6bd95bff2": "Videos",
+          "2f40841bde4c724b": "Browse training services",
+          "3b91a43396cc3347": "Browse resources",
+          "6175ec075cba3007": "切换至简体中文",
+          "1dae59f4ce5c8f34": "中文",
+          "2f05a1c8ad2aca61": "EN",
+          "5f387cbafc3c6513": "Language",
+          "527aadbda5e2c05f": "Skip to main content",
+          "95bc461b1fc12661": "Main navigation",
+          "2e77563bf31ec5d8": "Menu",
+          "5421b3eb1f7fcb68": "Close",
+          "e6398d937b577fbe": "Mobile navigation",
+          "335c3232a31ba0b0": "Science-based, compassionate dog training in Singapore.",
+          "5783db27531991ff": "Quick links",
+          "201bdfc4ecb882f6": "Quick Links",
+          "1989cf39e5e7b3f2": "Our services",
+          "41df936a8a642124": "Our Services",
+          "9a70b5f90565db71": "Get in Touch",
+          "8dc620e3e9f01189": "Service area",
+          "b65e13ea36b051f0": "Information",
+          "09d80d59b27cedea": "Privacy Policy",
+          "835826ff85c4a21b": "Home",
+          "247c6b9c227c76b9": "Services",
+          "bfcb9e6e20095013": "Breadcrumb"
+        },
+        "zh": {
+          "f0313219ffcf57d6": "申请咨询",
+          "6fd1707c1face050": "探索训练服务",
+          "fd8e4b1d2c74d51a": "查看费用",
+          "65a51b55d537260b": "联系我们",
+          "72bb4bcb99cc5a03": "返回首页",
+          "c90b9bba70804dc9": "网站",
+          "f46279b6bd95bff2": "视频",
+          "2f40841bde4c724b": "浏览训练服务",
+          "3b91a43396cc3347": "浏览资源",
+          "6175ec075cba3007": "Switch to English",
+          "1dae59f4ce5c8f34": "EN",
+          "2f05a1c8ad2aca61": "中文",
+          "5f387cbafc3c6513": "语言",
+          "527aadbda5e2c05f": "跳至主要内容",
+          "95bc461b1fc12661": "主导航",
+          "2e77563bf31ec5d8": "菜单",
+          "5421b3eb1f7fcb68": "关闭",
+          "e6398d937b577fbe": "移动导航",
+          "335c3232a31ba0b0": "在新加坡提供以科学与善意为本的犬只训练。",
+          "5783db27531991ff": "快速链接",
+          "201bdfc4ecb882f6": "快速链接",
+          "1989cf39e5e7b3f2": "训练服务",
+          "41df936a8a642124": "训练服务",
+          "9a70b5f90565db71": "联系我们",
+          "8dc620e3e9f01189": "服务地区",
+          "b65e13ea36b051f0": "更多信息",
+          "09d80d59b27cedea": "隐私政策",
+          "835826ff85c4a21b": "首页",
+          "247c6b9c227c76b9": "训练服务",
+          "bfcb9e6e20095013": "面包屑导航"
+        }
+      }
+    },
+    {
+      "id": "page-home",
+      "kind": "page",
+      "slug": "home",
+      "values": {
+        "shared": {
+          "enPath": "/",
+          "zhPath": "/zh/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-services",
+      "kind": "page",
+      "slug": "services",
+      "values": {
+        "shared": {
+          "enPath": "/services/",
+          "zhPath": "/zh/services/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-about",
+      "kind": "page",
+      "slug": "about",
+      "values": {
+        "shared": {
+          "enPath": "/about/",
+          "zhPath": "/zh/about/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-pricing",
+      "kind": "page",
+      "slug": "pricing",
+      "values": {
+        "shared": {
+          "enPath": "/pricing/",
+          "zhPath": "/zh/pricing/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-faq",
+      "kind": "page",
+      "slug": "faq",
+      "values": {
+        "shared": {
+          "enPath": "/faq/",
+          "zhPath": "/zh/faq/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-resources",
+      "kind": "page",
+      "slug": "resources",
+      "values": {
+        "shared": {
+          "enPath": "/resources/",
+          "zhPath": "/zh/resources/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-contact",
+      "kind": "page",
+      "slug": "contact",
+      "values": {
+        "shared": {
+          "enPath": "/contact-us/",
+          "zhPath": "/zh/contact-us/",
+          "source": "src/contact.js"
+        }
+      }
+    },
+    {
+      "id": "page-privacy",
+      "kind": "page",
+      "slug": "privacy",
+      "values": {
+        "shared": {
+          "enPath": "/privacy/",
+          "zhPath": "/zh/privacy/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-thank-you",
+      "kind": "utility",
+      "slug": "thank-you",
+      "values": {
+        "shared": {
+          "enPath": "/thank-you/",
+          "zhPath": "/zh/thank-you/",
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "page-not-found",
+      "kind": "utility",
+      "slug": "not-found",
+      "values": {
+        "shared": {
+          "enPath": null,
+          "zhPath": null,
+          "source": "src/pages.js"
+        }
+      }
+    },
+    {
+      "id": "service-puppy-foundation",
+      "kind": "service",
+      "slug": "puppy-foundation",
+      "values": {
+        "shared": {
+          "order": 0,
+          "artwork": "puppy-card",
+          "relatedIds": [
+            "life-skills",
+            "rescue-rehabilitation",
+            "behaviour-modification"
+          ],
+          "icon": "paw",
+          "fee": "puppy",
+          "related": "life-skills",
+          "faq": "sessions"
+        },
+        "en": {
+          "name": "Puppy Foundation",
+          "title": "Puppy Foundation (10 weeks)",
+          "seo": "Puppy Training in Singapore",
+          "intro": "Build confidence and everyday skills early.",
+          "who": "For puppies aged 2 to 5 months. Get in touch if your puppy is outside this age range.",
+          "short": "Socialisation, confidence and daily care for puppies aged 2 to 5 months.",
+          "topics": [
+            "Socialisation",
+            "Confidence building",
+            "Life skills",
+            "Handling and cooperative care",
+            "Toilet training",
+            "Chewing"
+          ],
+          "approach": "June starts with an assessment, then guides you through reward-based exercises to practise between sessions. The programme is spread over ten consecutive weeks.",
+          "question": "Is my puppy the right age?",
+          "answer": "The programme is designed for puppies aged 2 to 5 months. Ask June about other options if your puppy is outside that range.",
+          "formLabel": "Puppy Foundation"
+        },
+        "zh": {
+          "name": "幼犬基础训练",
+          "title": "幼犬基础训练（10周）",
+          "seo": "新加坡幼犬训练",
+          "intro": "从小培养自信和日常生活技能。",
+          "who": "适合2至5个月大的幼犬。如果您的幼犬不在这个年龄范围内，欢迎联系我们。",
+          "short": "为2至5个月大的幼犬建立自信，练习社会化和日常护理。",
+          "topics": [
+            "社会化",
+            "建立自信",
+            "日常生活技能",
+            "身体接触与合作式护理",
+            "如厕训练",
+            "啃咬行为"
+          ],
+          "approach": "June 会先进行评估，再指导您进行奖励式练习，并在课间继续练习。课程安排在连续十周内进行。",
+          "question": "我的幼犬年龄合适吗？",
+          "answer": "课程面向2至5个月大的幼犬。如果您的幼犬不在这个年龄范围内，可以向 June 咨询其他选择。",
+          "formLabel": "幼犬基础训练"
+        }
+      }
+    },
+    {
+      "id": "service-life-skills",
+      "kind": "service",
+      "slug": "life-skills",
+      "values": {
+        "shared": {
+          "order": 1,
+          "artwork": "life-card",
+          "relatedIds": [
+            "puppy-foundation",
+            "behaviour-modification",
+            "environment-management"
+          ],
+          "icon": "leash",
+          "fee": "session",
+          "related": "behaviour-modification",
+          "faq": "family"
+        },
+        "en": {
+          "name": "Adolescent & Adults Life Skills",
+          "seo": "Life Skills Training for Adolescent and Adult Dogs",
+          "intro": "Make everyday life together easier.",
+          "who": "For adolescent and adult dogs practising skills for life at home and on walks.",
+          "short": "Practical skills for adolescent and adult dogs, including recall and loose-leash walking.",
+          "topics": [
+            "Sit, down and wait",
+            "Recall",
+            "Leaving or dropping objects",
+            "Loose-leash walking",
+            "Focus and scent enrichment",
+            "Cooperative care"
+          ],
+          "approach": "Practise in familiar settings. June helps you decide which skills to work on, shows you how to practise them and adapts the plan to your dog’s progress.",
+          "question": "Can my family join the training?",
+          "answer": "Yes. The whole family is encouraged to take part so your dog can practise consistently with everyone.",
+          "formLabel": "Everyday Life Skills"
+        },
+        "zh": {
+          "name": "青少年及成年犬日常生活技能训练",
+          "seo": "青少年及成年犬日常生活技能训练",
+          "intro": "让您与狗狗的日常相处更轻松。",
+          "who": "适合需要练习居家和散步技能的青少年犬及成年犬。",
+          "short": "帮助青少年犬和成年犬练习召回、松绳随行等实用技能。",
+          "topics": [
+            "坐下、趴下与等待",
+            "召回",
+            "不碰或放下物品",
+            "松绳随行",
+            "专注力与嗅闻丰容",
+            "合作式护理"
+          ],
+          "approach": "从熟悉的环境开始练习。June 会和您确定优先训练的技能，示范练习方法，并根据狗狗的进展调整计划。",
+          "question": "家人可以一起参与训练吗？",
+          "answer": "可以。欢迎全家一起参与，让狗狗和每位家人练习时都能得到一致的引导。",
+          "formLabel": "日常生活技能训练"
+        }
+      }
+    },
+    {
+      "id": "service-behaviour-modification",
+      "kind": "service",
+      "slug": "behaviour-modification",
+      "values": {
+        "shared": {
+          "order": 2,
+          "artwork": "behaviour-card",
+          "relatedIds": [
+            "life-skills",
+            "rescue-rehabilitation",
+            "environment-management"
+          ],
+          "icon": "heart",
+          "fee": "session",
+          "related": "environment-management",
+          "faq": "punishment"
+        },
+        "en": {
+          "name": "Behaviour Analysis & Modification",
+          "seo": "Dog Behaviour Support in Singapore",
+          "intro": "Understand behaviour and work towards change with kindness.",
+          "who": "For dogs experiencing fear, anxiety or strong reactions in everyday situations. Describe what you observe in your own words.",
+          "short": "Individual support for fear, reactivity, barking and other behaviour concerns.",
+          "topics": [
+            "Excessive barking",
+            "Fear and frustration",
+            "Reactivity",
+            "Resource guarding",
+            "Separation anxiety"
+          ],
+          "approach": "June assesses the situations in which the behaviour occurs and helps you practise a plan based on positive reinforcement. Behaviour training is separate from veterinary care. If you suspect pain or illness, speak with your vet.",
+          "question": "Do you use punishment?",
+          "answer": "A Smiling Leash uses positive reinforcement and avoids tools or techniques that cause discomfort or intimidation.",
+          "formLabel": "Behaviour Support"
+        },
+        "zh": {
+          "name": "行为分析与调整",
+          "seo": "新加坡犬只行为分析与调整",
+          "intro": "以善意理解犬只行为，并逐步改善。",
+          "who": "适合在日常情境中表现出恐惧、焦虑或强烈反应的狗狗。您可以用自己的话描述观察到的情况。",
+          "short": "为恐惧、反应性行为、吠叫等行为困扰提供个别支持。",
+          "topics": [
+            "过度吠叫",
+            "恐惧与挫败",
+            "反应性行为",
+            "资源护卫",
+            "分离焦虑"
+          ],
+          "approach": "June 会评估行为发生的情境，并指导您按正向强化计划练习。行为训练与兽医诊疗各有不同的作用。如果您怀疑狗狗疼痛或生病，请咨询兽医。",
+          "question": "训练会使用惩罚吗？",
+          "answer": "A Smiling Leash 采用正向强化，并避免使用会造成不适或恐惧的工具和手段。",
+          "formLabel": "行为分析与调整"
+        }
+      }
+    },
+    {
+      "id": "service-rescue-rehabilitation",
+      "kind": "service",
+      "slug": "rescue-rehabilitation",
+      "values": {
+        "shared": {
+          "order": 3,
+          "artwork": "rescue-card",
+          "relatedIds": [
+            "behaviour-modification",
+            "environment-management",
+            "life-skills"
+          ],
+          "icon": "home-heart",
+          "fee": "session",
+          "related": "environment-management",
+          "faq": "sessions"
+        },
+        "en": {
+          "name": "Rescue Rehabilitation",
+          "seo": "Rescue Dog Rehabilitation in Singapore",
+          "intro": "Help your rescue dog settle in at their own pace.",
+          "who": "For families welcoming a rescue dog and carers helping a dog adjust to life in a home.",
+          "short": "Help your rescue dog decompress, build trust and adjust to a new home.",
+          "topics": [
+            "Decompression and adjustment",
+            "Communication",
+            "Building trust and a relationship",
+            "Life skills"
+          ],
+          "approach": "June observes how your dog is settling in. Together you work on communication, predictable routines and life skills at a pace your dog can manage.",
+          "question": "How is training conducted?",
+          "answer": "Training begins with an assessment and discussion. The plan and pace are tailored to the dog and home.",
+          "formLabel": "Rescue Rehabilitation"
+        },
+        "zh": {
+          "name": "救助犬适应训练",
+          "seo": "新加坡救助犬适应训练",
+          "intro": "帮助救助犬按自己的节奏适应新生活。",
+          "who": "适合刚迎接救助犬的家庭，以及帮助救助犬适应家庭生活的照护者。",
+          "short": "帮助救助犬减压、建立信任，并适应新家。",
+          "topics": [
+            "减压与适应",
+            "沟通",
+            "建立信任关系",
+            "日常生活技能"
+          ],
+          "approach": "June 会观察狗狗适应新环境的情况，再和您一起按狗狗能承受的节奏练习沟通、建立稳定的日常安排和生活技能。",
+          "question": "训练如何进行？",
+          "answer": "训练从评估和沟通开始。计划和节奏会根据狗狗及家庭环境调整。",
+          "formLabel": "救助犬适应训练"
+        }
+      }
+    },
+    {
+      "id": "service-environment-management",
+      "kind": "service",
+      "slug": "environment-management",
+      "values": {
+        "shared": {
+          "order": 4,
+          "artwork": "environment-card",
+          "relatedIds": [
+            "rescue-rehabilitation",
+            "behaviour-modification",
+            "special-requests"
+          ],
+          "icon": "home",
+          "fee": "session",
+          "related": "rescue-rehabilitation",
+          "faq": "sessions"
+        },
+        "en": {
+          "name": "Environmental Evaluation & Management",
+          "seo": "Dog Home Environment Evaluation in Singapore",
+          "intro": "Prepare your home for changes in your dog’s life.",
+          "who": "For households moving home or welcoming a new dog, baby, helper or long-term guest.",
+          "short": "Prepare your dog and household for a move or a new arrival.",
+          "topics": [
+            "Moving to a new home",
+            "Welcoming another dog",
+            "Preparing for a new baby",
+            "Welcoming a long-term guest or helper"
+          ],
+          "approach": "June reviews your dog’s environment and routines with you, then discusses practical ways to manage the change.",
+          "question": "Can training take place at home?",
+          "answer": "A Smiling Leash offers one-to-one onsite training in Singapore. Describe the changes at home when you enquire.",
+          "formLabel": "Environment Evaluation"
+        },
+        "zh": {
+          "name": "环境评估与管理",
+          "seo": "新加坡犬只家庭环境评估",
+          "intro": "为狗狗生活中的变化做好家庭环境准备。",
+          "who": "适合准备搬家，或即将迎接新狗狗、新生儿、新帮佣或长住访客的家庭。",
+          "short": "在搬家或迎接新成员前，为狗狗和家庭做好准备。",
+          "topics": [
+            "搬入新居",
+            "迎接另一只狗狗",
+            "为新生儿到来做准备",
+            "迎接长住访客或新帮佣"
+          ],
+          "approach": "June 会和您一起了解狗狗的生活环境与日常习惯，再讨论应对变化的实际做法。",
+          "question": "可以上门训练吗？",
+          "answer": "A Smiling Leash 在新加坡提供一对一上门训练。咨询时，欢迎说明家中即将发生的变化。",
+          "formLabel": "环境评估与管理"
+        }
+      }
+    },
+    {
+      "id": "service-special-requests",
+      "kind": "service",
+      "slug": "special-requests",
+      "values": {
+        "shared": {
+          "order": 5,
+          "artwork": "special-card",
+          "relatedIds": [
+            "environment-management",
+            "life-skills",
+            "behaviour-modification"
+          ],
+          "icon": "chat",
+          "fee": "custom",
+          "faq": "sessions"
+        },
+        "en": {
+          "name": "Special Requests",
+          "seo": "Special Dog Training Requests in Singapore",
+          "intro": "Let’s talk about your individual needs.",
+          "who": "For people asking about an online consultation, a training package as a gift or other requests.",
+          "short": "Discuss online consultations, training gifts or other individual requests.",
+          "topics": [
+            "Online consultations",
+            "Training packages as gifts",
+            "Other individual requests"
+          ],
+          "approach": "Tell June what you have in mind so you can discuss which arrangements might suit your needs.",
+          "question": "Can I arrange an online consultation?",
+          "answer": "You can enquire about online consultations. Ask June to confirm the format and availability for your request.",
+          "formLabel": "Special Requests"
+        },
+        "zh": {
+          "name": "特殊需求",
+          "seo": "新加坡犬只训练特殊需求",
+          "intro": "一起聊聊您的个别需求。",
+          "who": "适合想了解线上咨询、赠送训练课程或其他个别安排的人士。",
+          "short": "咨询线上训练、赠送训练课程或其他个别安排。",
+          "topics": [
+            "线上咨询",
+            "赠送训练课程",
+            "其他个别需求"
+          ],
+          "approach": "请告诉 June 您的想法，以便一起讨论适合您需求的安排。",
+          "question": "可以安排线上咨询吗？",
+          "answer": "您可以询问线上咨询。请向 June 确认适合您需求的形式和可安排的时间。",
+          "formLabel": "特殊需求"
+        }
+      }
+    },
+    {
+      "id": "faq-method",
+      "kind": "faq",
+      "slug": "method",
+      "values": {
+        "shared": {
+          "order": 0,
+          "anchor": "method",
+          "group": "main",
+          "icon": "flask",
+          "open": true,
+          "usesPrice": false
+        },
+        "en": {
+          "question": "What is your training methodology?",
+          "answer": "We use science-based training and positive reinforcement. We draw on learning theory to understand behaviour and reward useful skills, and give dogs room to take an active part in training."
+        },
+        "zh": {
+          "question": "您采用什么训练方法？",
+          "answer": "我们以学习理论为基础，采用正向强化。通过理解行为和奖励实用技能，让狗狗有机会主动参与训练。"
+        }
+      }
+    },
+    {
+      "id": "faq-effectiveness",
+      "kind": "faq",
+      "slug": "effectiveness",
+      "values": {
+        "shared": {
+          "order": 2,
+          "anchor": "effectiveness",
+          "group": "main",
+          "icon": "chart",
+          "open": true,
+          "usesPrice": false
+        },
+        "en": {
+          "question": "Why is it effective?",
+          "answer": "Rewards make it easier for dogs to learn which behaviours to repeat. An individual plan can reduce stress, give a dog more chances to succeed and support communication with their family."
+        },
+        "zh": {
+          "question": "为什么这种方法有效？",
+          "answer": "奖励能帮助狗狗理解哪些行为值得重复。个别训练计划可以减轻压力，让狗狗有更多机会练习，并改善与家人的沟通。"
+        }
+      }
+    },
+    {
+      "id": "faq-punishment",
+      "kind": "faq",
+      "slug": "punishment",
+      "values": {
+        "shared": {
+          "order": 3,
+          "anchor": "punishment",
+          "group": "main",
+          "icon": "heart",
+          "open": true,
+          "usesPrice": false
+        },
+        "en": {
+          "question": "Will I spoil my dog without punishment?",
+          "answer": "You can teach everyday boundaries by showing your dog what you want them to do and rewarding that behaviour. Punishment may interrupt a behaviour without teaching an alternative and can increase fear or stress."
+        },
+        "zh": {
+          "question": "不惩罚会宠坏狗狗吗？",
+          "answer": "您可以示范希望狗狗做出的行为，并给予奖励，从而建立日常规则。惩罚有时会暂时打断行为，却没有教会狗狗怎么做，并可能增加恐惧或压力。"
+        }
+      }
+    },
+    {
+      "id": "faq-sessions",
+      "kind": "faq",
+      "slug": "sessions",
+      "values": {
+        "shared": {
+          "order": 1,
+          "anchor": "sessions",
+          "group": "main",
+          "icon": "calendar",
+          "open": false,
+          "usesPrice": false
+        },
+        "en": {
+          "question": "How is training conducted?",
+          "answer": "June starts with a one-to-one assessment and discussion, usually at home or in a familiar area. The plan combines explanations, guided practice and follow-up exercises. Practice can extend to other settings where appropriate."
+        },
+        "zh": {
+          "question": "如何开展训练？",
+          "answer": "June 会先在家中或狗狗熟悉的环境中进行一对一评估和沟通。计划结合原理讲解、指导练习和课后练习，并可按需要在其他场景中练习。"
+        }
+      }
+    },
+    {
+      "id": "faq-rewards",
+      "kind": "faq",
+      "slug": "rewards",
+      "values": {
+        "shared": {
+          "order": 4,
+          "anchor": "rewards",
+          "group": "main",
+          "icon": "bone",
+          "open": false,
+          "usesPrice": false
+        },
+        "en": {
+          "question": "What if my dog is not food motivated?",
+          "answer": "Food is one possible reward. Games, toys or activities your dog enjoys can also reinforce a behaviour. What works depends on the dog and the setting."
+        },
+        "zh": {
+          "question": "狗狗对食物没有动力怎么办？",
+          "answer": "食物是奖励的一种选择。狗狗喜欢的游戏、玩具或活动也可以用来强化行为，具体取决于狗狗和当时的环境。"
+        }
+      }
+    },
+    {
+      "id": "faq-family",
+      "kind": "faq",
+      "slug": "family",
+      "values": {
+        "shared": {
+          "order": 5,
+          "anchor": "family",
+          "group": "main",
+          "icon": "paw",
+          "open": false,
+          "usesPrice": false
+        },
+        "en": {
+          "question": "Can you train my dog for me?",
+          "answer": "June teaches you how to practise and reward skills with your dog, so the learning carries into everyday life. Family members are encouraged to join."
+        },
+        "zh": {
+          "question": "可以代我训练狗狗吗？",
+          "answer": "June 会教您如何和狗狗一起练习并奖励目标行为，让所学技能用得上。欢迎家人一起参加。"
+        }
+      }
+    },
+    {
+      "id": "faq-fees",
+      "kind": "faq",
+      "slug": "fees",
+      "values": {
+        "shared": {
+          "order": 6,
+          "anchor": "fees",
+          "group": "main",
+          "icon": "database",
+          "open": false,
+          "usesPrice": true
+        },
+        "en": {
+          "question": "How long is each session and what does it cost?",
+          "answer": ""
+        },
+        "zh": {
+          "question": "每节课多久、费用多少？",
+          "answer": ""
+        }
+      }
+    },
+    {
+      "id": "resource-walk",
+      "kind": "resource",
+      "slug": "walk",
+      "values": {
+        "shared": {
+          "order": 0,
+          "group": "websites",
+          "url": "https://www.dogminded.training/blog/2019/5/27/the-life-changing-power-of-decompression-walks",
+          "artwork": "resource-walk",
+          "externalOnly": false
+        },
+        "en": {
+          "title": "Decompression Walk",
+          "summary": "An introduction to walks that give dogs space to sniff and explore."
+        },
+        "zh": {
+          "title": "减压散步",
+          "summary": "介绍如何在散步时让狗狗自由嗅闻和探索。"
+        }
+      }
+    },
+    {
+      "id": "resource-enrichment",
+      "kind": "resource",
+      "slug": "enrichment",
+      "values": {
+        "shared": {
+          "order": 1,
+          "group": "websites",
+          "url": "https://www.preventivevet.com/dogs/dog-enrichment-toys-games-and-more",
+          "artwork": "resource-enrichment",
+          "externalOnly": false
+        },
+        "en": {
+          "title": "Dog Enrichment",
+          "summary": "Ideas for toys, games and enrichment at home."
+        },
+        "zh": {
+          "title": "犬只丰容",
+          "summary": "提供居家玩具、游戏和丰容活动的点子。"
+        }
+      }
+    },
+    {
+      "id": "resource-study",
+      "kind": "resource",
+      "slug": "study",
+      "values": {
+        "shared": {
+          "order": 2,
+          "group": "websites",
+          "url": "https://www.dogfieldstudy.com/en",
+          "artwork": "resource-study",
+          "externalOnly": false
+        },
+        "en": {
+          "title": "Dog Field Study",
+          "summary": "Observations on what dogs do during walks."
+        },
+        "zh": {
+          "title": "犬只户外观察研究",
+          "summary": "了解对犬只散步行为的观察。"
+        }
+      }
+    },
+    {
+      "id": "resource-talk",
+      "kind": "resource",
+      "slug": "talk",
+      "values": {
+        "shared": {
+          "order": 3,
+          "group": "websites",
+          "url": "https://silentcanineconversations.com/",
+          "artwork": "resource-talk",
+          "externalOnly": false
+        },
+        "en": {
+          "title": "Silent Canine Conversations",
+          "summary": "Learning material about canine body language and communication."
+        },
+        "zh": {
+          "title": "无声犬只沟通",
+          "summary": "关于犬只肢体语言和沟通的学习资料。"
+        }
+      }
+    },
+    {
+      "id": "resource-pulling",
+      "kind": "resource",
+      "slug": "pulling",
+      "values": {
+        "shared": {
+          "order": 0,
+          "group": "videos",
+          "url": "https://youtu.be/aEDsJEQz2YA",
+          "artwork": "resource-pulling",
+          "externalOnly": false
+        },
+        "en": {
+          "title": "How to stop pulling on leash",
+          "summary": "A loose-leash walking demonstration using scent rewards."
+        },
+        "zh": {
+          "title": "如何减少牵绳拉扯",
+          "summary": "示范如何利用嗅闻奖励练习松绳随行。"
+        }
+      }
+    },
+    {
+      "id": "resource-handling",
+      "kind": "resource",
+      "slug": "handling",
+      "values": {
+        "shared": {
+          "order": 1,
+          "group": "videos",
+          "url": "https://youtu.be/EBWFVPY9Q3o",
+          "artwork": "resource-handling",
+          "externalOnly": false
+        },
+        "en": {
+          "title": "Leash handling tips from the Smiling Leash project",
+          "summary": "Tips on how to handle the leash during a walk."
+        },
+        "zh": {
+          "title": "Smiling Leash 项目的牵绳操作技巧",
+          "summary": "介绍散步时操作牵绳的技巧。"
+        }
+      }
+    },
+    {
+      "id": "resource-loose",
+      "kind": "resource",
+      "slug": "loose",
+      "values": {
+        "shared": {
+          "order": 2,
+          "group": "videos",
+          "url": "https://youtu.be/Vmzi7kw5RhE",
+          "artwork": "resource-loose",
+          "externalOnly": false
+        },
+        "en": {
+          "title": "Loose Leash Walking",
+          "summary": "A video of practical loose-leash walking tips."
+        },
+        "zh": {
+          "title": "松绳随行",
+          "summary": "分享松绳随行实用技巧的视频。"
+        }
+      }
+    },
+    {
+      "id": "resource-social",
+      "kind": "resource",
+      "slug": "social",
+      "values": {
+        "shared": {
+          "order": 3,
+          "group": "videos",
+          "url": "https://fb.watch/cTOs_zpMuY/",
+          "artwork": "resource-social",
+          "externalOnly": true
+        },
+        "en": {
+          "title": "Puppy socialisation",
+          "summary": "The original Facebook video link. Facebook may require sign-in to view it."
+        },
+        "zh": {
+          "title": "幼犬社会化",
+          "summary": "Facebook 原视频链接。观看时可能需要登录。"
+        }
+      }
+    },
+    {
+      "id": "business",
+      "kind": "settings",
+      "slug": "business",
+      "values": {
+        "shared": {
+          "name": "A Smiling Leash",
+          "trainer": "June Lim",
+          "email": "hello@asmilingleash.com",
+          "phone": "+65 9889 7761",
+          "tel": "+6598897761",
+          "instagram": "https://www.instagram.com/a.smiling.leash",
+          "tiktok": "https://www.tiktok.com/@a.smiling.leash",
+          "whatsapp": "https://api.whatsapp.com/qr/PZ6U45QYBRIVP1"
+        },
+        "en": {
+          "area": "Singapore"
+        },
+        "zh": {
+          "area": "新加坡"
+        }
+      }
+    },
+    {
+      "id": "menu",
+      "kind": "settings",
+      "slug": "menu",
+      "values": {
+        "shared": {
+          "order": [
+            "/",
+            "/services/",
+            "/about/",
+            "/pricing/",
+            "/resources/",
+            "/faq/"
+          ]
+        },
+        "en": {
+          "/": "Home",
+          "/services/": "Services",
+          "/about/": "About",
+          "/pricing/": "Pricing",
+          "/resources/": "Resources",
+          "/faq/": "FAQ"
+        },
+        "zh": {
+          "/": "首页",
+          "/services/": "训练服务",
+          "/about/": "关于我们",
+          "/pricing/": "训练费用",
+          "/resources/": "学习资源",
+          "/faq/": "常见问题"
+        }
+      }
+    },
+    {
+      "id": "credentials",
+      "kind": "settings",
+      "slug": "credentials",
+      "values": {
+        "shared": {
+          "verification": "pending",
+          "source": "Existing About page"
+        },
+        "en": {
+          "claims": [
+            [
+              "AVS and IAABC",
+              "The previous About page lists June as an AVS-accredited dog trainer under AVS-ACDT and an IAABC Accredited Dog Trainer."
+            ],
+            [
+              "Learning and Living with Animals",
+              "The previous About page lists Learning and Living with Animals (LLA) in behaviour analysis from Utah State University."
+            ]
+          ]
+        },
+        "zh": {
+          "claims": [
+            [
+              "AVS 与 IAABC",
+              "原「关于我们」页面列出 June 的 AVS-ACDT 及 IAABC 犬只训练师资质。"
+            ],
+            [
+              "与动物共同学习与生活",
+              "原「关于我们」页面列出犹他州立大学 Learning and Living with Animals（LLA）行为分析课程认证。"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "media-about-dog",
+      "kind": "media",
+      "slug": "about-dog",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/about-dog.webp",
+          "width": 316,
+          "height": 132,
+          "mime": "image/webp",
+          "bytes": 6154,
+          "sha256": "e222814c9d2a13dd4c856272d157381fed9b74da54fe403df12d6bc12a259668",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-about-portrait",
+      "kind": "media",
+      "slug": "about-portrait",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/about-portrait.webp",
+          "width": 374,
+          "height": 212,
+          "mime": "image/webp",
+          "bytes": 12930,
+          "sha256": "c029ce0e26ce55725fa8feef6d38eecb663a1d6f3405eb66ed96cb577d60fe5d",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-about-values",
+      "kind": "media",
+      "slug": "about-values",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/about-values.webp",
+          "width": 315,
+          "height": 166,
+          "mime": "image/webp",
+          "bytes": 9992,
+          "sha256": "d44452fc18d9e433db65e10d17705b88ce1d1f376396963e7ac2733d6a68a70e",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-behaviour-card",
+      "kind": "media",
+      "slug": "behaviour-card",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/behaviour-card.webp",
+          "width": 276,
+          "height": 96,
+          "mime": "image/webp",
+          "bytes": 4374,
+          "sha256": "7a256f7e85a510a4959bebefc24fb3613a2ae57a09ef67c43b7b0987f1df42c7",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-brand-mark",
+      "kind": "media",
+      "slug": "brand-mark",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/brand-mark.webp",
+          "width": 51,
+          "height": 36,
+          "mime": "image/webp",
+          "bytes": 876,
+          "sha256": "0339510bb96d81ee66547604e5449844c3a00562a8a51a099976f6f55edfb310",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-consult-dog",
+      "kind": "media",
+      "slug": "consult-dog",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/consult-dog.webp",
+          "width": 173,
+          "height": 84,
+          "mime": "image/webp",
+          "bytes": 2226,
+          "sha256": "9d0db60f0e83d13185f52bbe1375620ebdacd8c0765cdaaf258a16022e662507",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-contact-dog",
+      "kind": "media",
+      "slug": "contact-dog",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/contact-dog.webp",
+          "width": 318,
+          "height": 220,
+          "mime": "image/webp",
+          "bytes": 11282,
+          "sha256": "abbc88bd4f17b2ea6db830967d765ff4ac219f91dfc8867961f6690040c93cc0",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-environment-card",
+      "kind": "media",
+      "slug": "environment-card",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/environment-card.webp",
+          "width": 276,
+          "height": 96,
+          "mime": "image/webp",
+          "bytes": 7110,
+          "sha256": "679d5ebbd7e1a57565db63c1396f26eecebc4482956b6194f7956c717db35d6a",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-faq-photo",
+      "kind": "media",
+      "slug": "faq-photo",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/faq-photo.webp",
+          "width": 246,
+          "height": 174,
+          "mime": "image/webp",
+          "bytes": 8398,
+          "sha256": "123fce8925e53b785f8be2e43cf5744497e1fc2f6ce365390d0d9416f6d67860",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-guide-photo",
+      "kind": "media",
+      "slug": "guide-photo",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/guide-photo.webp",
+          "width": 323,
+          "height": 151,
+          "mime": "image/webp",
+          "bytes": 8166,
+          "sha256": "025fc78281bb0cc28b1a199eec078bfd96a03e267db49147914c334b41803501",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-about",
+      "kind": "media",
+      "slug": "hero-about",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-about.webp",
+          "width": 529,
+          "height": 293,
+          "mime": "image/webp",
+          "bytes": 25222,
+          "sha256": "3d9dd7911f5456d69aba2d6fb980a9c031ea01c9efdb47d99f0790dc03e6b4c2",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-contact",
+      "kind": "media",
+      "slug": "hero-contact",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-contact.webp",
+          "width": 544,
+          "height": 265,
+          "mime": "image/webp",
+          "bytes": 24118,
+          "sha256": "7c662500cf8d4d24c2cb5267ef852050db5bb3814bb1550314f916168405d8f4",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-faq",
+      "kind": "media",
+      "slug": "hero-faq",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-faq.webp",
+          "width": 524,
+          "height": 290,
+          "mime": "image/webp",
+          "bytes": 25248,
+          "sha256": "077cc1783a411d0a7384f5f3d7bb2d0edd55a02c0ab7bd42171c7099695d2dca",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-home",
+      "kind": "media",
+      "slug": "hero-home",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-home.webp",
+          "width": 551,
+          "height": 264,
+          "mime": "image/webp",
+          "bytes": 25078,
+          "sha256": "e17eecd12ed00fa2b437cf1760a85b9ecd9262731ea6be15ca54d66cf5fcaa54",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-pricing",
+      "kind": "media",
+      "slug": "hero-pricing",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-pricing.webp",
+          "width": 546,
+          "height": 292,
+          "mime": "image/webp",
+          "bytes": 25758,
+          "sha256": "5ba96db7d962dff11ebe5a1be11790d7ee4827c57d535ccc4ae5f6e318134358",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-privacy",
+      "kind": "media",
+      "slug": "hero-privacy",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-privacy.webp",
+          "width": 552,
+          "height": 232,
+          "mime": "image/webp",
+          "bytes": 21210,
+          "sha256": "e8a8a24100605ba1065a42df0ffc323e79abdb61745a5d216abe9322d24651c2",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-puppy",
+      "kind": "media",
+      "slug": "hero-puppy",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-puppy.webp",
+          "width": 557,
+          "height": 238,
+          "mime": "image/webp",
+          "bytes": 25520,
+          "sha256": "12920b2346afca155bd2b4c7739a3bd597d585e152ea9b25d455cde9c7c0560f",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-resources",
+      "kind": "media",
+      "slug": "hero-resources",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-resources.webp",
+          "width": 525,
+          "height": 279,
+          "mime": "image/webp",
+          "bytes": 25044,
+          "sha256": "c5200c25bdcb424aaca77433d5e9b0dffdb44d0a3d9e447e0aeeae0d60ee5c52",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-hero-services",
+      "kind": "media",
+      "slug": "hero-services",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/hero-services.webp",
+          "width": 517,
+          "height": 263,
+          "mime": "image/webp",
+          "bytes": 25212,
+          "sha256": "81bf427461c64ee705234a2209ceb3ab6affc9518d4b82edc520b2bcc82f8841",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-home-why",
+      "kind": "media",
+      "slug": "home-why",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/home-why.webp",
+          "width": 305,
+          "height": 161,
+          "mime": "image/webp",
+          "bytes": 8438,
+          "sha256": "956b9a5b78c1146942e27b5643459cfbfbf60990895fe80e3552bc4651a89030",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-life-card",
+      "kind": "media",
+      "slug": "life-card",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/life-card.webp",
+          "width": 276,
+          "height": 96,
+          "mime": "image/webp",
+          "bytes": 5514,
+          "sha256": "b32f4cbc8f9206be45fe80b784b852384a3138b40a54a0f7e749888983f001f1",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-not-found-dog",
+      "kind": "media",
+      "slug": "not-found-dog",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/not-found-dog.webp",
+          "width": 670,
+          "height": 310,
+          "mime": "image/webp",
+          "bytes": 28566,
+          "sha256": "ef9dec8b0eea6891f2dbae76581f2dc9250d1f05fbfe9335dd7e40e86f365cc3",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-pricing-life",
+      "kind": "media",
+      "slug": "pricing-life",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/pricing-life.webp",
+          "width": 110,
+          "height": 152,
+          "mime": "image/webp",
+          "bytes": 3856,
+          "sha256": "d908889e940c878f4c4aab3fd0e7eeecb042f779bc18e1e31439a27d49acf99a",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-pricing-puppy",
+      "kind": "media",
+      "slug": "pricing-puppy",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/pricing-puppy.webp",
+          "width": 151,
+          "height": 155,
+          "mime": "image/webp",
+          "bytes": 5012,
+          "sha256": "da4a3ec675ca3f30042c90cce065a0e5b156fb9d9857fd1952aeb22038be3b34",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-puppy-card",
+      "kind": "media",
+      "slug": "puppy-card",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/puppy-card.webp",
+          "width": 277,
+          "height": 96,
+          "mime": "image/webp",
+          "bytes": 4902,
+          "sha256": "730b7a628ff9ae7d8e33c99b59bf42154f32e5ea08814780762e34822f41f8fe",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-puppy-portrait",
+      "kind": "media",
+      "slug": "puppy-portrait",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/puppy-portrait.webp",
+          "width": 230,
+          "height": 133,
+          "mime": "image/webp",
+          "bytes": 6620,
+          "sha256": "921dc168c532322f829921b71e8c965538453eaeb268335afbc33ccebd85bf9b",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-puppy-practice",
+      "kind": "media",
+      "slug": "puppy-practice",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/puppy-practice.webp",
+          "width": 333,
+          "height": 167,
+          "mime": "image/webp",
+          "bytes": 9534,
+          "sha256": "28b37ba65413cec2de25b9fc07787f0cdde1dfac86682f6a5d50e0ce25cf25a9",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-receipt-dog",
+      "kind": "media",
+      "slug": "receipt-dog",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/receipt-dog.webp",
+          "width": 672,
+          "height": 269,
+          "mime": "image/webp",
+          "bytes": 23510,
+          "sha256": "81c84b9ad2550412a6fefeea473d7351d8d71709adde8647c6a871f42f8ea808",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-rescue-card",
+      "kind": "media",
+      "slug": "rescue-card",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/rescue-card.webp",
+          "width": 277,
+          "height": 96,
+          "mime": "image/webp",
+          "bytes": 4784,
+          "sha256": "e17049ddc0ebc0ebbe7ab1fc1f67871857ceee600cc4a12f50fecd8a36adc3cd",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-enrichment",
+      "kind": "media",
+      "slug": "resource-enrichment",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-enrichment.webp",
+          "width": 186,
+          "height": 73,
+          "mime": "image/webp",
+          "bytes": 4158,
+          "sha256": "6a1f0985f7a79ce56e3db310b79659879bdc30d2d16f6d0c9c96352048544584",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-handling",
+      "kind": "media",
+      "slug": "resource-handling",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-handling.webp",
+          "width": 197,
+          "height": 49,
+          "mime": "image/webp",
+          "bytes": 2002,
+          "sha256": "8122f17b4c32a158fd91cecd84eae3cb034302f442539d2710c7626f9ee61a55",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-loose",
+      "kind": "media",
+      "slug": "resource-loose",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-loose.webp",
+          "width": 198,
+          "height": 48,
+          "mime": "image/webp",
+          "bytes": 2216,
+          "sha256": "4bf712a8fe8e245648bdf55fec51c5c24fd3b429c71787456e491031402a63f2",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-pulling",
+      "kind": "media",
+      "slug": "resource-pulling",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-pulling.webp",
+          "width": 198,
+          "height": 47,
+          "mime": "image/webp",
+          "bytes": 2226,
+          "sha256": "a8093c21dc9b2b9de2689b50d5bba3d63195a787577c96258ca6df8edd89bceb",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-social",
+      "kind": "media",
+      "slug": "resource-social",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-social.webp",
+          "width": 169,
+          "height": 43,
+          "mime": "image/webp",
+          "bytes": 584,
+          "sha256": "e3047818bd6c61add65b0d755256887ff247a08fe626e282814ec84d7596ebd2",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-study",
+      "kind": "media",
+      "slug": "resource-study",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-study.webp",
+          "width": 186,
+          "height": 72,
+          "mime": "image/webp",
+          "bytes": 2944,
+          "sha256": "51252cf692c574603d3145a1c508757faaa69154815767ff2533a2670a7eb112",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-talk",
+      "kind": "media",
+      "slug": "resource-talk",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-talk.webp",
+          "width": 186,
+          "height": 73,
+          "mime": "image/webp",
+          "bytes": 2666,
+          "sha256": "6da76b74dd6bd7103ca7802bd1bc5026fd33cbe2b3566f144d0c0175d5a151ae",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-resource-walk",
+      "kind": "media",
+      "slug": "resource-walk",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/resource-walk.webp",
+          "width": 186,
+          "height": 71,
+          "mime": "image/webp",
+          "bytes": 4378,
+          "sha256": "961f1b94cbb585aeddda9f4f6532b888eaf685be46bfb08a5b5f3cfbfd1ec857",
+          "rights": "pending"
+        }
+      }
+    },
+    {
+      "id": "media-special-card",
+      "kind": "media",
+      "slug": "special-card",
+      "values": {
+        "shared": {
+          "file": "assets/mockups/special-card.webp",
+          "width": 276,
+          "height": 96,
+          "mime": "image/webp",
+          "bytes": 4552,
+          "sha256": "5e58a0f151a541013bd5dd9a1498adc1f1e0cf0d3b96d43bd1af04945c4f6322",
+          "rights": "pending"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local template checks</title>
+<style>
+body {margin: 16px; font: 16px/1.4 system-ui; color: #202B26; background: #FAF8F3}
+h1, h2, p {margin: 0 0 .5rem}
+button {font: inherit; padding: .5rem}
+fieldset {display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; border: 1px solid #CAD8CF}
+.test-frame {position: fixed; top: 0; left: -4000px; border: 0}
+.sample-row {display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .5rem; margin-bottom: 1.25rem}
+.sample {position: relative; overflow: hidden; border: 1px solid #CAD8CF}
+.sample iframe {border: 0; transform-origin: top left}
+.sample span {display: block; background: #DDEBE3; padding: .25rem}
+pre {white-space: pre-wrap}
+#single {max-width: 100%; overflow: auto}
+#single iframe {border: 1px solid #CAD8CF}
+</style>
+<h1>Template layout checks</h1>
+<p>Local browser QA for A Smiling Leash.</p>
+<fieldset><legend>Check every route</legend><button id="run">Run the responsive checks</button><output id="results" aria-live="polite"></output></fieldset>
+<fieldset><legend>Visual inspection</legend><button id="gallery-en">English gallery</button><button id="gallery-zh">Chinese gallery</button><button id="mobile">Open 320px mobile home</button></fieldset>
+<div id="gallery"></div><div id="single"></div><pre id="issues"></pre>
+<script>
+const widths = [320,360,375,390,414,768,1024,1280,1440,1920];
+const detailPaths = ['puppy-foundation','life-skills','behaviour-modification','rescue-rehabilitation','environment-management','special-requests'].map(slug => '/services/' + slug + '/');
+const templates = [['Home','/'], ['Services','/services/'], ['Service detail',detailPaths[0]], ['About','/about/'], ['Pricing','/pricing/'], ['FAQ','/faq/'], ['Resources','/resources/'], ['Contact','/contact-us/?service=environment-management'], ['Privacy','/privacy/'], ['Receipt','/thank-you/'], ['404','/no-such-page/']];
+const paths = [...new Set([...templates.map(([,path]) => path), ...detailPaths])];
+const results = document.querySelector('#results');
+const issues = document.querySelector('#issues');
+const gallery = document.querySelector('#gallery');
+const single = document.querySelector('#single');
+
+function load(frame, path) {
+  return new Promise((resolve) => {
+    frame.onload = resolve;
+    frame.src = path;
+  });
+}
+
+// A non-visual source must not displace the image or the adjacent pricing panel.
+function checkPhotoLayout(doc, isServiceDetail) {
+  for (const source of doc.querySelectorAll('picture > source')) {
+    if (source.getBoundingClientRect().width > 1) return 'image source occupies layout space';
+  }
+  if (!isServiceDetail) return '';
+
+  const grid = doc.querySelector('.detail-price');
+  const panel = grid.querySelector('.detail-price-panel');
+  const bounds = grid.getBoundingClientRect();
+  const content = panel.getBoundingClientRect();
+  const image = grid.querySelector('img').getBoundingClientRect();
+  const link = panel.querySelector('a').getBoundingClientRect();
+  if (Math.abs(content.right - bounds.right) > 1 || Math.abs(content.top - bounds.top) > 1) {
+    return 'fee panel misses its row or the right edge of the grid';
+  }
+  if (image.width && (image.right > content.left + 1 || Math.abs(image.top - content.top) > 1)) {
+    return 'fee image overlaps the panel or occupies a separate row';
+  }
+  if (link.left < content.left - 1 || link.right > content.right + 1 ||
+      link.top < content.top - 1 || link.bottom > content.bottom + 1) {
+    return 'pricing link extends beyond the panel';
+  }
+  return '';
+}
+
+document.querySelector('#run').onclick = async (event) => {
+  event.currentTarget.disabled = true;
+  issues.textContent = '';
+  const cases = [];
+  for (const locale of ['', '/zh']) {
+    for (const route of paths) {
+      for (const width of widths) cases.push({ path: locale + route, width, height: width === 768 ? 1024 : 780, zoom: false });
+      if (!route.includes('#')) cases.push({ path: locale + route, width: 320, height: 780, zoom: true });
+    }
+    for (const [,route] of templates) cases.push({ path: locale + route, width: 667, height: 375, zoom: false });
+  }
+  const failures = [];
+  let total = 0;
+  results.textContent = 'Running ' + cases.length + ' checks…';
+  async function runColumn(index) {
+    const frame = document.createElement('iframe');
+    frame.title = 'Layout test ' + index;
+    frame.className = 'test-frame';
+    document.body.append(frame);
+    for (const entry of cases.slice(index * Math.ceil(cases.length / 6), (index + 1) * Math.ceil(cases.length / 6))) {
+      const { path, width, height, zoom } = entry;
+      frame.width = width;
+      frame.height = height;
+      await load(frame, path);
+      try {
+        const doc = frame.contentDocument;
+        if (zoom) doc.documentElement.style.fontSize = '200%';
+        await doc.fonts.ready;
+        const actual = doc.defaultView.innerWidth;
+        const wide = Math.max(doc.documentElement.scrollWidth, doc.body.scrollWidth) - doc.documentElement.clientWidth;
+        const rendered = [...doc.images].filter(img => img.getClientRects().length);
+        await Promise.all(rendered.map(img => {
+          img.loading = 'eager';
+          return img.decode().catch(() => {});
+        }));
+        const images = rendered.filter(img => !img.naturalWidth);
+        const nav = doc.querySelector('.masthead');
+        const clipped = [...nav.children].some(child => child.getBoundingClientRect().right > doc.documentElement.clientWidth + 1);
+        const photoIssue = checkPhotoLayout(doc, detailPaths.includes(path.replace(/^\/zh(?=\/)/, '')));
+        if (photoIssue) failures.push([path, width, height, zoom ? '200%' : '100%', photoIssue].join(' '));
+        if (doc.querySelectorAll('h1').length !== 1 || actual !== width || wide > 1 || images.length || clipped) {
+          failures.push([path, width, height, zoom ? '200%' : '100%', 'actual=' + actual, 'overflow=' + wide, 'images=' + images.length, 'nav=' + clipped].join(' '));
+        }
+      } catch (error) {
+        failures.push(path + ' ' + width + ' ' + error.message);
+      }
+      total++;
+      if (total % 24 === 0) results.textContent = total + ' of ' + cases.length + ' checked';
+    }
+    frame.remove();
+  }
+  await Promise.all(Array.from({length: 6}, (_,index) => runColumn(index)));
+  results.textContent = total + ' checked, ' + failures.length + ' failed';
+  issues.textContent = failures.join('\n');
+  document.querySelector('#run').disabled = false;
+};
+
+function showGallery(locale) {
+  gallery.replaceChildren();
+  single.replaceChildren();
+  for (const [label, route] of templates) {
+    const heading = document.createElement('h2');
+    heading.textContent = label;
+    const row = document.createElement('div');
+    row.className = 'sample-row';
+    for (const width of [390, 768, 1280]) {
+      const cell = document.createElement('div');
+      cell.className = 'sample';
+      const caption = document.createElement('span');
+      caption.textContent = width + ' px';
+      const frame = document.createElement('iframe');
+      frame.title = label + ' at ' + width + ' pixels';
+      frame.width = width;
+      frame.height = 760;
+      frame.src = locale + route;
+      cell.append(caption, frame);
+      row.append(cell);
+      new ResizeObserver(() => {
+        const scale = Math.min((cell.clientWidth - 2) / width, .5);
+        frame.style.transform = 'scale(' + scale + ')';
+        cell.style.height = (760 * scale + 31) + 'px';
+      }).observe(cell);
+    }
+    gallery.append(heading, row);
+  }
+}
+document.querySelector('#gallery-en').onclick = () => showGallery('');
+document.querySelector('#gallery-zh').onclick = () => showGallery('/zh');
+document.querySelector('#mobile').onclick = () => {
+  gallery.replaceChildren();
+  single.replaceChildren();
+  const frame = document.createElement('iframe');
+  frame.title = 'Mobile home';
+  frame.src = '/';
+  frame.width = 320;
+  frame.height = 680;
+  single.append(frame);
+};
+</script>
+</html>

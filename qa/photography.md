@@ -1,0 +1,15 @@
+# Photography acceptance
+
+The visual refresh covers the 15 English routes, their Simplified Chinese equivalents and the two localized not-found responses. The receipt has a direct-entry and a confirmed state. The 37 editorial photographs replace the 37 reference-image crops. The original brand mark is used in the header, footer and favicon. The previous files remain in assets/mockups and version 2 is the recovery point at ce7bcad224f24b2efcc41485e381e30e7cdc679f.
+
+The campaign uses soft natural daylight, visible coat and fabric textures and everyday dog training activities. The founder section uses an illustrative training-tools image. The credential cards remain text and functional icons. The photographs are generated illustrations. They do not document particular staff, clients or results.
+
+The file names, localized descriptions, original dimensions and candidate widths are in src/photography.js. The originals are PNG images at 1672 × 941. Assets/photos contains 180 AVIF and WebP derivatives. The Worker serves the chosen candidate with the correct media type. The image dimensions reserve space and the content is discoverable in server-rendered picture elements. The priority image is eager. Other photographs are lazy. The decorative consultation-banner dog has empty alternative text.
+
+## Reproduction and results
+
+Run npm run build and npm test with Node. The seven Worker test groups cover internal routes and anchors, localization, metadata, service selection, receipt and error states, and every advertised image candidate. The responsive browser page is available from the local development server at /_local-layout-checks/. The final Chrome run passed 374 of 374 route and viewport combinations, including both locales, 320–1920 px, representative landscape views and 200% text. Visible image decoding, overflow, navigation width and main headings were checked. The browser journey from services to puppy consultation preserved the selected service after switching to Chinese.
+
+The homepage comparison used the same local Chromium preview, foreground 390 × 800 and 1280 × 800 iframes, default network and CPU, three alternating loads per version and width, with a shared cache. Lab LCP medians at 390 px were 688 ms for v2 and 580 ms after the change. At 1280 px the readings were 1024 ms and 1118 ms respectively, with one missing candidate observation excluded. Observed CLS was 0 on these twelve loads. Candidate AVIF hero widths were 480 and 832 pixels. These small lab samples do not establish field Core Web Vitals. The photographed pages have additional image bytes. The measured homepage resource body sizes for the candidate were 122177 and 223540 bytes, compared with 94642 and 119754 bytes for v2. These are loaded asset body sizes in the measurement window.
+
+The private site retains its noindex and empty preview sitemap. Field INP, real-device performance and Lighthouse Performance, Accessibility and SEO scores are unverified. Native 4K was requested and the available original was smaller. All web files were downsampled from the originals.
