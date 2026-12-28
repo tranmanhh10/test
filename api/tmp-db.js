@@ -66,12 +66,8 @@ function makeStmt(db, sql, params = []) {
       return { meta: { changes } };
     },
     _execInBatch() {
-      const stmt = db.prepare(sql);
-      stmt.bind(params);
-      const results = [];
-      while (stmt.step()) results.push(stmt.getAsObject());
-      stmt.free();
-      return { results, meta: { changes: db.getRowsModified() } };
+      db.run(sql, params);
+      return { meta: { changes: db.getRowsModified() } };
     }
   };
 }
