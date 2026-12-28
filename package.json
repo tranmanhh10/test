@@ -14,5 +14,8 @@
     "reset": "node scripts/reset-cms.mjs",
     "inspect": "node scripts/inspect-cms.mjs",
     "bulk": "node scripts/bulk-test.mjs"
+  },
+  "dependencies": {
+    "sql.js": "^1.17.0"
   }
 }
