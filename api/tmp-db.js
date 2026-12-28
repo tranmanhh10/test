@@ -4,13 +4,23 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import initSqlJs from 'sql.js';
+import { emailOf, encodePassword, nextId } from '../auth/secrets.mjs';
 
 const DB_PATH = path.join(os.tmpdir(), 'asl-cms.sqlite');
 const MEDIA_DIR = path.join(os.tmpdir(), 'asl-media');
 const DRIZZLE_DIR = fileURLToPath(new URL('../drizzle', import.meta.url));
+const AUTH_SCHEMA_PATH = fileURLToPath(new URL('../auth/schema.sql', import.meta.url));
 const WASM_PATH = fileURLToPath(new URL('../node_modules/sql.js/dist/sql-wasm.wasm', import.meta.url));
 
 let dbPromise;
+
+function save(db) {
+  fs.writeFileSync(DB_PATH, Buffer.from(db.export()));
+}
+
+function normalize(params) {
+  return params.map((p) => (p === undefined ? null : p));
+}
 
 async function getDb() {
   if (!dbPromise) {
@@ -24,8 +34,17 @@ async function getDb() {
         for (const file of migrations) {
           db.run(fs.readFileSync(path.join(DRIZZLE_DIR, file), 'utf8'));
         }
-        db.run("INSERT OR IGNORE INTO memberships (user_id, role) VALUES ('demo-admin', 'admin')");
-        fs.writeFileSync(DB_PATH, Buffer.from(db.export()));
+        db.run(fs.readFileSync(AUTH_SCHEMA_PATH, 'utf8'));
+        db.run('CREATE TABLE IF NOT EXISTS demo_challenges (token_hash TEXT PRIMARY KEY, data TEXT NOT NULL, expires INTEGER NOT NULL)');
+
+        const email = emailOf(process.env.ADMIN_EMAIL || 'admin@example.com');
+        const password = process.env.ADMIN_PASSWORD || 'AdminDemoPassword123!';
+        if (!email) throw new Error('Invalid ADMIN_EMAIL');
+        const hash = await encodePassword(password);
+        const id = nextId();
+        db.run('INSERT INTO accounts (id, email, password_hash, temporary_password) VALUES (?, ?, ?, 1)', [id, email, hash]);
+        db.run("INSERT INTO memberships (user_id, role) VALUES (?, 'admin')", [id]);
+        save(db);
       }
       return db;
     })();
@@ -33,17 +52,9 @@ async function getDb() {
   return dbPromise;
 }
 
-function save(db) {
-  fs.writeFileSync(DB_PATH, Buffer.from(db.export()));
-}
-
-function normalize(params) {
-  return params.map((p) => (p === undefined ? null : p));
-}
-
-function makeStmt(db, sql, params = []) {
+function makeD1Stmt(db, sql, params = []) {
   return {
-    bind: (...args) => makeStmt(db, sql, normalize(args)),
+    bind: (...args) => makeD1Stmt(db, sql, normalize(args)),
     async first(col) {
       const stmt = db.prepare(sql);
       stmt.bind(params);
@@ -66,16 +77,22 @@ function makeStmt(db, sql, params = []) {
       return { meta: { changes } };
     },
     _execInBatch() {
-      db.run(sql, params);
-      return { meta: { changes: db.getRowsModified() } };
+      const stmt = db.prepare(sql);
+      stmt.bind(params);
+      const results = [];
+      while (stmt.step()) results.push(stmt.getAsObject());
+      stmt.free();
+      return { results, meta: { changes: db.getRowsModified() } };
     }
   };
 }
 
-export async function getTmpD1() {
+export async function getTmpStores() {
   const db = await getDb();
-  return {
-    prepare: (sql) => makeStmt(db, sql),
+  let txDepth = 0;
+
+  const d1 = {
+    prepare: (sql) => makeD1Stmt(db, sql),
     async batch(stmts) {
       const out = [];
       db.run('BEGIN');
@@ -90,6 +107,57 @@ export async function getTmpD1() {
       }
     }
   };
+
+  const sync = {
+    exec(sql) {
+      db.run(sql);
+      if (txDepth === 0) save(db);
+    },
+    prepare(sql) {
+      return {
+        get(...args) {
+          const stmt = db.prepare(sql);
+          stmt.bind(normalize(args));
+          const row = stmt.step() ? stmt.getAsObject() : undefined;
+          stmt.free();
+          return row;
+        },
+        all(...args) {
+          const stmt = db.prepare(sql);
+          stmt.bind(normalize(args));
+          const rows = [];
+          while (stmt.step()) rows.push(stmt.getAsObject());
+          stmt.free();
+          return rows;
+        },
+        run(...args) {
+          db.run(sql, normalize(args));
+          const changes = db.getRowsModified();
+          if (txDepth === 0) save(db);
+          return { changes };
+        }
+      };
+    },
+    transaction(work) {
+      txDepth++;
+      if (txDepth === 1) db.run('BEGIN');
+      try {
+        const result = work();
+        if (txDepth === 1) {
+          db.run('COMMIT');
+          save(db);
+        }
+        return result;
+      } catch (err) {
+        if (txDepth === 1) db.run('ROLLBACK');
+        throw err;
+      } finally {
+        txDepth--;
+      }
+    }
+  };
+
+  return { d1, sync, bucket: tmpBucket };
 }
 
 function mediaPath(key) {
