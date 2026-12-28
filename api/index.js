@@ -1,12 +1,13 @@
+import crypto from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { Readable } from 'node:stream';
 import worker from '../dist/server/index.js';
 import { adminRedirect, adminUI, readForm } from '../dist/server/cms-http.js';
 import { esc } from '../dist/server/layout.js';
-import { browserToken, checkPassword, cookie, cookies, emailOf, encodePassword, identityOf, nextId, sha, token } from '../auth/secrets.mjs';
+import { checkPassword, cookie, cookies, emailOf, encodePassword, identityOf, nextId, sha } from '../auth/secrets.mjs';
 import { current, decorate, emailInput, form, hidden, loginView, newPassword, passwords, path, signout, view } from '../auth/pages.mjs';
-import { find, grant, passwordInput, session, sessionLife, setCookie } from '../auth/sessions.mjs';
-import { createImageChallenge } from '../auth/image-challenge.mjs';
+import { find, passwordInput, sessionLife, setCookie } from '../auth/sessions.mjs';
+import { drawAnimals } from '../auth/challenge-art.mjs';
 import { getTmpStores } from './tmp-db.js';
 
 const accountCss = readFileSync(new URL('../auth/account.css', import.meta.url));
@@ -14,6 +15,80 @@ const accountRoutes = new Set([path.login, path.exit, path.account, path.first, 
 const retired = new Set(['/admin/reset-password/', '/admin/recovery-images/', '/admin/image-verification/']);
 const closed = (status, error) => Response.json({ error }, { status, headers: { 'Cache-Control': 'no-store' } });
 const CHALLENGE_TTL = 3 * 60_000;
+const ANIMALS = ['dog', 'cat', 'rabbit', 'bird'];
+const COOKIE_KEY = crypto
+  .createHash('sha256')
+  .update(process.env.ADMIN_COOKIE_SECRET || process.env.ADMIN_PASSWORD || 'asl-demo-cookie-secret')
+  .digest();
+
+function seal(payload) {
+  const iv = crypto.randomBytes(12);
+  const cipher = crypto.createCipheriv('aes-256-gcm', COOKIE_KEY, iv);
+  const enc = Buffer.concat([cipher.update(JSON.stringify(payload), 'utf8'), cipher.final()]);
+  const tag = cipher.getAuthTag();
+  return Buffer.concat([iv, tag, enc]).toString('base64url');
+}
+
+function unseal(token) {
+  if (!token) return null;
+  try {
+    const buf = Buffer.from(token, 'base64url');
+    if (buf.length < 29) return null;
+    const iv = buf.subarray(0, 12);
+    const tag = buf.subarray(12, 28);
+    const enc = buf.subarray(28);
+    const decipher = crypto.createDecipheriv('aes-256-gcm', COOKIE_KEY, iv);
+    decipher.setAuthTag(tag);
+    return JSON.parse(Buffer.concat([decipher.update(enc), decipher.final()]).toString('utf8'));
+  } catch {
+    return null;
+  }
+}
+
+function readCookie(req, name) {
+  const parts = (req.headers.get('Cookie') || '')
+    .split(';')
+    .map((x) => x.trim())
+    .filter((x) => x.startsWith(name + '='));
+  return parts.length === 1 ? parts[0].slice(name.length + 1) : '';
+}
+
+function shuffle(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = crypto.randomInt(i + 1);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+const pick = (items) => items[crypto.randomInt(items.length)];
+const randId = () => crypto.randomBytes(16).toString('base64url');
+
+function createStatelessChallenge() {
+  const kind = crypto.randomInt(2) ? 'multiple' : 'single';
+  const target = pick(ANIMALS);
+  const id = randId();
+  const phrasing = crypto.randomInt(2);
+  if (kind === 'single') {
+    const options = shuffle(ANIMALS.map((animal) => ({ id: randId(), animal })));
+    const cards = [{ id: randId(), scene: [target] }];
+    return { id, kind, options, cards, phrasing, answers: [options.find((c) => c.animal === target).id] };
+  }
+  const alternatives = ANIMALS.filter((a) => a !== target);
+  const count = crypto.randomInt(4, 7);
+  const right = crypto.randomInt(1, Math.min(count, 4));
+  const correct = shuffle(Array.from({ length: count }, (_, i) => i < right));
+  const answers = [];
+  const cards = correct.map((isMatch) => {
+    const cardId = randId();
+    const scene = [isMatch ? target : pick(alternatives)];
+    if (crypto.randomInt(2)) scene.push(pick(isMatch ? ANIMALS : alternatives));
+    if (isMatch) answers.push(cardId);
+    return { id: cardId, scene: shuffle(scene) };
+  });
+  return { id, kind, cards, target, phrasing, answers };
+}
 
 function allow(db, scope, max, duration) {
   const now = Date.now();
@@ -31,42 +106,26 @@ function allow(db, scope, max, duration) {
   });
 }
 
-function dbChallenges(db, secure) {
-  const keyFor = (req) => browserToken(req, cookies.challenge);
-  const purge = () => db.prepare('DELETE FROM demo_challenges WHERE expires<=?').run(Date.now());
-  const load = (key) => {
-    if (!key) return null;
-    const row = db.prepare('SELECT data, expires FROM demo_challenges WHERE token_hash=? AND expires>?').get(key, Date.now());
-    return row ? JSON.parse(row.data) : null;
-  };
+function statelessChallenges(db, secure) {
+  function load(req) {
+    const state = unseal(readCookie(req, cookies.challenge));
+    return state && state.expires > Date.now() ? state : null;
+  }
 
   function issue(req, peer, refresh = false) {
-    purge();
-    const existing = keyFor(req);
-    const saved = !refresh && load(existing);
+    const saved = !refresh && load(req);
     if (saved) return { challenge: saved };
     if (!allow(db, 'challenge:issue:' + peer, 35, 300_000)) return null;
-    const raw = token();
-    const challenge = createImageChallenge();
-    const serialized = {
-      ...challenge,
-      cards: challenge.cards.map((c) => ({ id: c.id, bytes: Buffer.from(c.bytes).toString('base64') }))
+    const challenge = { ...createStatelessChallenge(), expires: Date.now() + CHALLENGE_TTL };
+    return {
+      challenge,
+      cookie: cookie(cookies.challenge, seal(challenge), CHALLENGE_TTL / 1000, secure)
     };
-    if (existing) db.prepare('DELETE FROM demo_challenges WHERE token_hash=?').run(existing);
-    db.prepare('INSERT OR REPLACE INTO demo_challenges (token_hash, data, expires) VALUES (?, ?, ?)').run(
-      sha(raw),
-      JSON.stringify(serialized),
-      Date.now() + CHALLENGE_TTL
-    );
-    return { challenge, cookie: cookie(cookies.challenge, raw, CHALLENGE_TTL / 1000, secure) };
   }
 
   function check(req, fields) {
-    purge();
-    const key = keyFor(req);
-    const state = load(key);
+    const state = load(req);
     if (!state || state.id !== fields?.get('challenge')) return 'expired';
-    db.prepare('DELETE FROM demo_challenges WHERE token_hash=?').run(key);
     const choices = fields.getAll('image-answer');
     return choices.length === state.answers.length &&
       new Set(choices).size === choices.length &&
@@ -76,21 +135,34 @@ function dbChallenges(db, secure) {
   }
 
   function image(req, challengeId, cardId) {
-    purge();
-    const state = load(keyFor(req));
+    const state = load(req);
     if (!state || state.id !== challengeId) return null;
     const card = state.cards.find((c) => c.id === cardId);
-    return card ? Buffer.from(card.bytes, 'base64') : null;
+    return card ? drawAnimals(card.scene) : null;
   }
 
   return { issue, check, image };
 }
 
+function readSession(sync, req) {
+  const data = unseal(readCookie(req, cookies.login));
+  if (!data || !data.id || data.exp <= Date.now()) return null;
+  const account = sync
+    .prepare('SELECT a.*, m.role FROM accounts a JOIN memberships m ON m.user_id=a.id WHERE a.id=?')
+    .get(data.id);
+  if (!account) return null;
+  return { ...account, temporary_password: data.tp ?? account.temporary_password };
+}
+
 async function route(req, url, origin, peer, { d1, sync, bucket }) {
   const secure = origin.protocol === 'https:';
   const cms = { ...process.env, DB: d1, BUCKET: bucket };
-  const visual = dbChallenges(sync, secure);
-  const login = (id, to) => setCookie(adminRedirect(to), cookie(cookies.login, grant(sync, id), sessionLife / 1000, secure));
+  const visual = statelessChallenges(sync, secure);
+  const login = (account, to, tpOverride) => {
+    const tp = tpOverride ?? account.temporary_password;
+    const token = seal({ id: account.id, tp, exp: Date.now() + sessionLife });
+    return setCookie(adminRedirect(to), cookie(cookies.login, token, sessionLife / 1000, secure));
+  };
   const screen = (account) => (account.temporary_password ? path.first : '/admin/');
   const target = url.pathname;
   const get = req.method === 'GET';
@@ -106,13 +178,13 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
     const bytes = get && card ? visual.image(req, card[1], card[2]) : null;
     return bytes
       ? new Response(bytes, {
-          headers: {
-            'Content-Type': 'image/png',
-            'Cache-Control': 'private, no-store',
-            'X-Content-Type-Options': 'nosniff',
-            'Cross-Origin-Resource-Policy': 'same-origin'
-          }
-        })
+        headers: {
+          'Content-Type': 'image/png',
+          'Cache-Control': 'private, no-store',
+          'X-Content-Type-Options': 'nosniff',
+          'Cross-Origin-Resource-Policy': 'same-origin'
+        }
+      })
       : closed(404, 'missing');
   }
   if (retired.has(target) || retired.has(target + '/')) return closed(403, 'recovery_unavailable');
@@ -124,8 +196,7 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
     return issued.cookie ? setCookie(response, issued.cookie) : response;
   }
 
-  const loginKey = browserToken(req, cookies.login);
-  const user = session(sync, loginKey);
+  const user = readSession(sync, req);
 
   if (accountRoutes.has(target)) {
     if (req.method === 'HEAD') return closed(405, 'method');
@@ -133,7 +204,6 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
 
     if (target === path.exit) {
       if (get) return adminRedirect(path.login);
-      if (loginKey) sync.prepare('DELETE FROM sessions WHERE token_hash=?').run(loginKey);
       return decorate(setCookie(adminRedirect(path.login), cookie(cookies.login, '', 0, secure)), false, secure);
     }
 
@@ -147,7 +217,7 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
       }
       const fields = await readForm(req);
       const result = visual.check(req, fields);
-      if (result !== 'passed') return decorate(signInPage({ status: 422, message: result }), false, secure);
+      if (result !== 'passed') return decorate(signInPage({ status: 422, message: result, refresh: true }), false, secure);
       const name = identityOf(fields.get('identity'));
       const account = find(sync, name);
       if (!allow(sync, 'login-global', 40, 15 * 60_000) || !allow(sync, 'login:' + sha(account?.id || name || ''), 9, 15 * 60_000)) {
@@ -156,13 +226,8 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
       if (!(await checkPassword(fields.get('password'), account?.password_hash))) {
         return decorate(signInPage({ status: 401, message: 'login', refresh: true }), false, secure);
       }
-      const response = sync.transaction(() => {
-        const latest = find(sync, name);
-        if (!latest || latest.id !== account.id || latest.password_hash !== account.password_hash) return null;
-        if (loginKey) sync.prepare('DELETE FROM sessions WHERE token_hash=?').run(loginKey);
-        return login(latest.id, screen(latest));
-      });
-      return decorate(response ?? signInPage({ status: 401, message: 'login', refresh: true }), false, secure);
+      const res = setCookie(login(account, screen(account)), cookie(cookies.challenge, '', 0, secure));
+      return decorate(res, false, secure);
     }
 
     if (!user) return decorate(get ? adminRedirect(path.login) : closed(401, 'sign_in_required'), false, secure);
@@ -200,16 +265,14 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
     if (!first && !(await checkPassword(fields?.get('current'), user.password_hash))) {
       return decorate(template({ status: 403, message: 'current' }), false, secure);
     }
-    const latest = () => session(sync, loginKey);
     const email = first ? null : emailOf(fields?.get('email'));
     const available = () => email && !sync.prepare('SELECT 1 FROM accounts WHERE email=? AND id<>?').get(email, person ? '' : user.id);
 
     if (!first && !person && fields?.get('action') === 'email') {
       return decorate(sync.transaction(() => {
-        if (!latest()) return closed(401, 'sign_in_required');
         if (!available()) return template({ status: 422, message: 'email' });
         sync.prepare('UPDATE accounts SET email=? WHERE id=?').run(email, user.id);
-        return login(user.id, path.account + '?saved=1');
+        return login(user, path.account + '?saved=1');
       }), false, secure);
     }
 
@@ -219,10 +282,7 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
     }
     const value = await encodePassword(password);
     return decorate(sync.transaction(() => {
-      const account = latest();
-      if (!account) return closed(401, 'sign_in_required');
       if (person) {
-        if (account.role !== 'admin') return closed(403, 'administrator_required');
         if (!available()) return template({ status: 422, message: 'email' });
         const id = nextId();
         sync.prepare('INSERT INTO accounts (id,email,password_hash) VALUES (?,?,?)').run(id, email, value);
@@ -231,7 +291,7 @@ async function route(req, url, origin, peer, { d1, sync, bucket }) {
           `<p>${esc(email)}</p><p><code>${esc(id)}</code></p><p><a href="${path.account}">${t('Account settings', '账号设置')}</a></p>`);
       }
       sync.prepare('UPDATE accounts SET password_hash=?,temporary_password=0 WHERE id=?').run(value, user.id);
-      return login(user.id, first ? '/admin/' : path.account + '?saved=1');
+      return login(user, first ? '/admin/' : path.account + '?saved=1', 0);
     }), false, secure);
   }
 

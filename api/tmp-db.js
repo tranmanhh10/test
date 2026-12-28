@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import initSqlJs from 'sql.js';
-import { emailOf, encodePassword, nextId } from '../auth/secrets.mjs';
+import { emailOf, encodePassword } from '../auth/secrets.mjs';
 
 const DB_PATH = path.join(os.tmpdir(), 'asl-cms.sqlite');
 const MEDIA_DIR = path.join(os.tmpdir(), 'asl-media');
@@ -41,7 +41,7 @@ async function getDb() {
         const password = process.env.ADMIN_PASSWORD || 'AdminDemoPassword123!';
         if (!email) throw new Error('Invalid ADMIN_EMAIL');
         const hash = await encodePassword(password);
-        const id = nextId();
+        const id = 'usr_' + crypto.createHash('sha256').update(email).digest('hex').slice(0, 32);
         db.run('INSERT INTO accounts (id, email, password_hash, temporary_password) VALUES (?, ?, ?, 1)', [id, email, hash]);
         db.run("INSERT INTO memberships (user_id, role) VALUES (?, 'admin')", [id]);
         save(db);
